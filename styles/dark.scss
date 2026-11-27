@@ -1,11 +1,14 @@
 /*-- scss:defaults --*/
-$primary: #7cc4de !default;
-$navbar-bg: #1f2428 !default;
-$navbar-fg: #e6e6e6 !default;
-$body-bg: #181c1f !default;
-$body-color: #e3e6e8 !default;
+// Modo oscuro: azul noche (como una celda de flujo) y bases más luminosas
+$paper:     #0F1A2B !default;
+$surface:   #16233A !default;
+$ink:       #E3EAF2 !default;
+$ink-muted: #9DB0C5 !default;
+$accent:    #8AB6FF !default;
+$base-a:    #4CC38A !default;
+$base-c:    #6AA5FF !default;
+$base-g:    #F2B84B !default;
+$base-t:    #FF6B76 !default;
+$code-bg:   #16233A !default;
 
 /*-- scss:rules --*/
-.navbar { border-bottom: 1px solid rgba(255,255,255,.08); }
-.meta { color: #a9b3ba; }
-.entry-list > ul > li, ul.entry-list > li { border-left-color: rgba(124,196,222,.45); }

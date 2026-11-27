@@ -9,6 +9,7 @@ project:
     - "!papeles_curriculum/"
   resources:
     - "files/*.pdf"
+    - "styles/hero.js"
 
 execute:
   freeze: auto                  # el código en vivo se ejecuta una vez y se guarda en _freeze/
@@ -25,7 +26,9 @@ website:
   open-graph: true
   navbar:
     title: "Erick Cuevas-Fernández"
-    collapse-below: lg
+    collapse-below: xl
+    logo: images/logo.svg
+    logo-alt: "Logotipo: cuatro barras con los colores de las bases A, C, G y T"
     left:
       - text: "Inicio"
         href: index.qmd
@@ -52,7 +55,7 @@ website:
         aria-label: LinkedIn
   page-footer:
     left: "© 2026 Erick Cuevas-Fernández"
-    right: "Hecho con [Quarto](https://quarto.org) · Built with Quarto"
+    right: "[Hecho con [Quarto](https://quarto.org)]{.lang-es}[Built with [Quarto](https://quarto.org)]{.lang-en}"
 
 format:
   html:
