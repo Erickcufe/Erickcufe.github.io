@@ -135,6 +135,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     document.documentElement.setAttribute("lang", lang);
   })();
 </script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<link href="site_libs/leaflet-1.3.1/leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet-1.3.1/leaflet.js"></script>
+<link href="site_libs/leafletfix-1.0.0/leafletfix.css" rel="stylesheet">
+<script src="site_libs/proj4-2.6.2/proj4.min.js"></script>
+<script src="site_libs/Proj4Leaflet-1.0.1/proj4leaflet.js"></script>
+<link href="site_libs/rstudio_leaflet-1.3.1/rstudio_leaflet.css" rel="stylesheet">
+<script src="site_libs/leaflet-binding-2.2.3/leaflet.js"></script>
 
 
 <meta property="og:title" content="Software — Erick Cuevas-Fernández">
@@ -429,9 +439,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(paquetes, <span class="fu">aes</span>(<span class="at">x =</span> anio, <span class="at">y =</span> <span class="fu">reorder</span>(paquete, <span class="sc">-</span>anio), <span class="at">colour =</span> tema)) <span class="sc">+</span></span>
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">size =</span> <span class="dv">4</span>) <span class="sc">+</span></span>
 <span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="dv">2019</span><span class="sc">:</span><span class="dv">2024</span>) <span class="sc">+</span></span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"Genómica y salud"</span> <span class="ot">=</span> <span class="st">"#1f5f7a"</span>,</span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>                                 <span class="st">"Datos abiertos"</span> <span class="ot">=</span> <span class="st">"#c0793a"</span>,</span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>                                 <span class="st">"Otras herramientas"</span> <span class="ot">=</span> <span class="st">"#7a8a94"</span>)) <span class="sc">+</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"Genómica y salud"</span> <span class="ot">=</span> <span class="st">"#2F6FD6"</span>,</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>                                 <span class="st">"Datos abiertos"</span> <span class="ot">=</span> <span class="st">"#D99A1E"</span>,</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>                                 <span class="st">"Otras herramientas"</span> <span class="ot">=</span> <span class="st">"#8796A8"</span>)) <span class="sc">+</span></span>
 <span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>, <span class="at">colour =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
 <span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">13</span>) <span class="sc">+</span></span>
 <span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"top"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
@@ -444,29 +454,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </section>
-<section id="mis-paquetes-en-el-tiempomy-packages-over-time-1" class="level2">
-<h2 class="anchored" data-anchor-id="mis-paquetes-en-el-tiempomy-packages-over-time-1"><span class="lang-es">Mis paquetes en el tiempo</span><span class="lang-en">My packages over time</span></h2>
-<p><span class="lang-es">Año de la última actualización de cada paquete en GitHub.</span><span class="lang-en">Year of each package’s latest update on GitHub.</span></p>
+<section id="genómica-y-saludgenomics-and-health" class="level2">
+<h2 class="anchored" data-anchor-id="genómica-y-saludgenomics-and-health"><span class="lang-es">Genómica y salud</span><span class="lang-en">Genomics and health</span></h2>
+<section id="seekerbio" class="level3 sw-card cat-gen">
+<h3 class="anchored" data-anchor-id="seekerbio"><a href="https://github.com/Erickcufe/seekerBio">seekerBio</a></h3>
+<p><span class="lang-es">Busca información de genes y de polimorfismos de un solo nucleótido (SNP) en Ensembl y Reactome, y agrupa las vías de Reactome en categorías generales con catálogos que vienen dentro del paquete.</span><span class="lang-en">Searches gene and single-nucleotide polymorphism (SNP) information in Ensembl and Reactome, and groups Reactome pathways into general categories using catalogues bundled with the package.</span></p>
+<p><span class="lang-es">Vías de Reactome que incluye cada catálogo de seekerBio (se calcula sin conexión, con los datos del paquete):</span><span class="lang-en">Reactome pathways in each seekerBio catalogue (computed offline from the package data):</span></p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>paquetes <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">paquete =</span> <span class="fu">c</span>(<span class="st">"qualitycheck"</span>, <span class="st">"starwarssay"</span>, <span class="st">"hgdp"</span>, <span class="st">"CardiovascularRisk"</span>, <span class="st">"ChemLigand"</span>,</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>              <span class="st">"CriptoDummy"</span>, <span class="st">"enpecyt2017"</span>, <span class="st">"pef2021"</span>, <span class="st">"TransparenciaPresupuestariaProgramas"</span>,</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>              <span class="st">"sgdp"</span>, <span class="st">"seekerBio"</span>),</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">anio =</span> <span class="fu">c</span>(<span class="dv">2019</span>, <span class="dv">2020</span>, <span class="dv">2020</span>, <span class="dv">2020</span>, <span class="dv">2020</span>, <span class="dv">2020</span>, <span class="dv">2021</span>, <span class="dv">2021</span>, <span class="dv">2021</span>, <span class="dv">2023</span>, <span class="dv">2024</span>),</span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">tema =</span> <span class="fu">c</span>(<span class="st">"Otras herramientas"</span>, <span class="st">"Otras herramientas"</span>, <span class="st">"Genómica y salud"</span>, <span class="st">"Genómica y salud"</span>,</span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>           <span class="st">"Genómica y salud"</span>, <span class="st">"Otras herramientas"</span>, <span class="st">"Datos abiertos"</span>, <span class="st">"Datos abiertos"</span>,</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>           <span class="st">"Datos abiertos"</span>, <span class="st">"Genómica y salud"</span>, <span class="st">"Genómica y salud"</span>)</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(paquetes, <span class="fu">aes</span>(<span class="at">x =</span> anio, <span class="at">y =</span> <span class="fu">reorder</span>(paquete, <span class="sc">-</span>anio), <span class="at">colour =</span> tema)) <span class="sc">+</span></span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">size =</span> <span class="dv">4</span>) <span class="sc">+</span></span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="dv">2019</span><span class="sc">:</span><span class="dv">2024</span>) <span class="sc">+</span></span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"Genómica y salud"</span> <span class="ot">=</span> <span class="st">"#1f5f7a"</span>,</span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>                                 <span class="st">"Datos abiertos"</span> <span class="ot">=</span> <span class="st">"#c0793a"</span>,</span>
-<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>                                 <span class="st">"Otras herramientas"</span> <span class="ot">=</span> <span class="st">"#7a8a94"</span>)) <span class="sc">+</span></span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>, <span class="at">colour =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">13</span>) <span class="sc">+</span></span>
-<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"top"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>catalogos <span class="ot">&lt;-</span> <span class="fu">grep</span>(<span class="st">"_seeker$"</span>, <span class="fu">data</span>(<span class="at">package =</span> <span class="st">"seekerBio"</span>)<span class="sc">$</span>results[, <span class="st">"Item"</span>], <span class="at">value =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>e <span class="ot">&lt;-</span> <span class="fu">new.env</span>()</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">data</span>(<span class="at">list =</span> catalogos, <span class="at">package =</span> <span class="st">"seekerBio"</span>, <span class="at">envir =</span> e)</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>conteo <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">categoria =</span> <span class="fu">gsub</span>(<span class="st">"_"</span>, <span class="st">" "</span>, <span class="fu">sub</span>(<span class="st">"_seeker$"</span>, <span class="st">""</span>, catalogos)),</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">vias =</span> <span class="fu">vapply</span>(catalogos, <span class="cf">function</span>(x) <span class="fu">nrow</span>(e[[x]]), <span class="fu">integer</span>(<span class="dv">1</span>))</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(conteo, <span class="fu">aes</span>(<span class="at">x =</span> vias, <span class="at">y =</span> <span class="fu">reorder</span>(categoria, vias))) <span class="sc">+</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">"#2F6FD6"</span>) <span class="sc">+</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Reactome pathways"</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">13</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -475,44 +481,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-</section>
-<section id="genómica-y-saludgenomics-and-health" class="level2">
-<h2 class="anchored" data-anchor-id="genómica-y-saludgenomics-and-health"><span class="lang-es">Genómica y salud</span><span class="lang-en">Genomics and health</span></h2>
-<section id="seekerbio" class="level3 sw-card">
-<h3 class="anchored" data-anchor-id="seekerbio"><a href="https://github.com/Erickcufe/seekerBio">seekerBio</a></h3>
-<p><span class="lang-es">Busca información de genes y de polimorfismos de un solo nucleótido (SNP) en Ensembl y Reactome, y agrupa las vías de Reactome en categorías generales con catálogos que vienen dentro del paquete.</span><span class="lang-en">Searches gene and single-nucleotide polymorphism (SNP) information in Ensembl and Reactome, and groups Reactome pathways into general categories using catalogues bundled with the package.</span></p>
-<p><span class="lang-es">Vías de Reactome que incluye cada catálogo de seekerBio (se calcula sin conexión, con los datos del paquete):</span><span class="lang-en">Reactome pathways in each seekerBio catalogue (computed offline from the package data):</span></p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>catalogos <span class="ot">&lt;-</span> <span class="fu">grep</span>(<span class="st">"_seeker$"</span>, <span class="fu">data</span>(<span class="at">package =</span> <span class="st">"seekerBio"</span>)<span class="sc">$</span>results[, <span class="st">"Item"</span>], <span class="at">value =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>e <span class="ot">&lt;-</span> <span class="fu">new.env</span>()</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="fu">data</span>(<span class="at">list =</span> catalogos, <span class="at">package =</span> <span class="st">"seekerBio"</span>, <span class="at">envir =</span> e)</span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>conteo <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">categoria =</span> <span class="fu">gsub</span>(<span class="st">"_"</span>, <span class="st">" "</span>, <span class="fu">sub</span>(<span class="st">"_seeker$"</span>, <span class="st">""</span>, catalogos)),</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">vias =</span> <span class="fu">vapply</span>(catalogos, <span class="cf">function</span>(x) <span class="fu">nrow</span>(e[[x]]), <span class="fu">integer</span>(<span class="dv">1</span>))</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(conteo, <span class="fu">aes</span>(<span class="at">x =</span> vias, <span class="at">y =</span> <span class="fu">reorder</span>(categoria, vias))) <span class="sc">+</span></span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">"#1f5f7a"</span>) <span class="sc">+</span></span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Reactome pathways"</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">13</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="software_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
 <p><span class="lang-es">Clasificar vías de Reactome de un gen (ejemplo de la documentación del paquete, también sin conexión):</span><span class="lang-en">Classifying a gene’s Reactome pathways (example from the package documentation, also offline):</span></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>vias <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">Gen =</span> <span class="fu">c</span>(<span class="st">"MMP12"</span>, <span class="st">"MMP12"</span>, <span class="st">"MMP12"</span>),</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">ID =</span> <span class="fu">c</span>(<span class="st">"R-HSA-1442490"</span>, <span class="st">"R-HSA-1474228"</span>, <span class="st">"R-HSA-1474244"</span>),</span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">Path_name =</span> <span class="fu">c</span>(<span class="st">"Collagen degradation"</span>,</span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>                <span class="st">"Degradation of the extracellular matrix"</span>,</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>                <span class="st">"Extracellular matrix organization"</span>)</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>seekerBio<span class="sc">::</span><span class="fu">seeker_pathway_order</span>(vias)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>vias <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">Gen =</span> <span class="fu">c</span>(<span class="st">"MMP12"</span>, <span class="st">"MMP12"</span>, <span class="st">"MMP12"</span>),</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">ID =</span> <span class="fu">c</span>(<span class="st">"R-HSA-1442490"</span>, <span class="st">"R-HSA-1474228"</span>, <span class="st">"R-HSA-1474244"</span>),</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">Path_name =</span> <span class="fu">c</span>(<span class="st">"Collagen degradation"</span>,</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>                <span class="st">"Degradation of the extracellular matrix"</span>,</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>                <span class="st">"Extracellular matrix organization"</span>)</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>seekerBio<span class="sc">::</span><span class="fu">seeker_pathway_order</span>(vias)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>    Gen            ID                               Path_name
 1 MMP12 R-HSA-1442490                    Collagen degradation
@@ -526,34 +504,62 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <p><span class="lang-es">Las funciones que consultan Ensembl en línea, como el gráfico de desequilibrio de ligamiento, se muestran sin ejecutar porque hacen cientos de consultas y pueden tardar horas:</span><span class="lang-en">Functions that query Ensembl online, such as the linkage-disequilibrium plot, are shown without running because they make hundreds of requests and can take hours:</span></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>seekerBio<span class="sc">::</span><span class="fu">seeker_snp_ld_plot</span>(<span class="st">"rs7412"</span>)   <span class="co"># desequilibrio de ligamiento alrededor de rs7412 (APOE)</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>seekerBio<span class="sc">::</span><span class="fu">seeker_haploview</span>(<span class="st">"rs7412"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>seekerBio<span class="sc">::</span><span class="fu">seeker_snp_ld_plot</span>(<span class="st">"rs7412"</span>)   <span class="co"># desequilibrio de ligamiento alrededor de rs7412 (APOE)</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>seekerBio<span class="sc">::</span><span class="fu">seeker_haploview</span>(<span class="st">"rs7412"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="hgdp" class="level3 sw-card">
+<section id="hgdp" class="level3 sw-card cat-gen">
 <h3 class="anchored" data-anchor-id="hgdp"><a href="https://github.com/Erickcufe/hgdp">hgdp</a></h3>
 <p><span class="lang-es">Datos depurados del Human Genome Diversity Panel (HGDP), organizados por población.</span><span class="lang-en">Cleaned data from the Human Genome Diversity Panel (HGDP), organised by population.</span></p>
 </section>
-<section id="enpecyt2017" class="level3 sw-card">
+<section id="sgdp" class="level3 sw-card cat-gen">
+<h3 class="anchored" data-anchor-id="sgdp"><a href="https://github.com/Erickcufe/sgdp">sgdp</a></h3>
+<p><span class="lang-es">Datos del Simons Genome Diversity Project (SGDP).</span><span class="lang-en">Data from the Simons Genome Diversity Project (SGDP).</span></p>
+</section>
+<section id="chemligand" class="level3 sw-card cat-gen">
+<h3 class="anchored" data-anchor-id="chemligand"><a href="https://github.com/Erickcufe/ChemLigand">ChemLigand</a></h3>
+<p><span class="lang-es">Crea matrices con propiedades fisicoquímicas de ligandos y proteínas.</span><span class="lang-en">Builds matrices of physicochemical properties of ligands and proteins.</span></p>
+</section>
+<section id="cardiovascularrisk" class="level3 sw-card cat-gen">
+<h3 class="anchored" data-anchor-id="cardiovascularrisk"><a href="https://github.com/Erickcufe/CardiovascularRisk">CardiovascularRisk</a></h3>
+<p><span class="lang-es">Funciones para calcular el puntaje de riesgo de enfermedad cardiovascular en Centro y Latinoamérica a partir de edad, sexo y tabaquismo.</span><span class="lang-en">Functions to compute a cardiovascular disease risk score for Central and Latin America from age, sex and smoking status.</span></p>
+</section>
+</section>
+<section id="datos-abiertos-de-méxicomexican-open-data" class="level2">
+<h2 class="anchored" data-anchor-id="datos-abiertos-de-méxicomexican-open-data"><span class="lang-es">Datos abiertos de México</span><span class="lang-en">Mexican open data</span></h2>
+<section id="mxearthquakes" class="level3 sw-card cat-data">
+<h3 class="anchored" data-anchor-id="mxearthquakes"><a href="https://github.com/ComunidadBioInfo/mxearthquakes">mxearthquakes</a></h3>
+<p><span class="lang-es">Coautor. Base de datos de los sismos históricos en México, desarrollada con la Comunidad de Desarrolladores de Software en Bioinformática (CDSB).</span><span class="lang-en">Co-author. Database of historical earthquakes in Mexico, developed with the Community of Bioinformatics Software Developers (CDSB, Comunidad de Desarrolladores de Software en Bioinformática).</span></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ploteq() busca los datos del paquete en la ruta de búsqueda, por eso se carga con library()</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mxearthquakes)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ploteq</span>(<span class="st">"Veracruz"</span>, <span class="dv">2003</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="leaflet html-widget html-fill-item" id="htmlwidget-b8697e1c061586be64eb" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-b8697e1c061586be64eb">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]},{"method":"addCircleMarkers","args":[[17.41,17.37,17.54,17.31,17.57,18.43,17.34,17.59,17.48,19.09,17.42,17.36,17.46,17.45,17.34,17.58,17.59,17.72,17.51,17.62,17.54,17.37,17.4,18.12,18.19,17.75,17.41,17.38,17.42,17.82,19.04,18.33,18.35,17.67,17.48,17.72,17.43,17.6,17.51,17.54,17.4,18.54,17.24],[-94.81999999999999,-94.83,-95.15000000000001,-94.45999999999999,-94.75,-95.56999999999999,-94.03,-93.98999999999999,-95.76000000000001,-95.91,-94.52,-94.63,-93.84999999999999,-94.47,-94.40000000000001,-95.04000000000001,-94.22,-94.98999999999999,-94.84,-94.55,-95.72,-94.02,-94.86,-94.56999999999999,-94.65000000000001,-95.2,-93.98999999999999,-94.34999999999999,-94.84,-94.73999999999999,-96.41,-95.69,-95.33,-94.42,-94.53,-94.81999999999999,-94.41,-95.79000000000001,-95.06,-94.3,-94.64,-94.51000000000001,-94.28],[3.9,3.8,3.9,3.9,4.1,3.6,4.1,4.3,3.7,4.1,4,3.9,4,4.1,4.2,3.8,3.8,3.8,4.6,3.6,3.8,3.9,4,3.9,3.8,3.9,4.2,3.8,4.6,3.8,3.8,3.6,3.8,3.9,3.9,4.1,4,3.7,3.6,3.9,3.9,3.9,3.9],null,null,{"interactive":true,"className":"","stroke":false,"color":["#900EA4","#6A00A8","#900EA4","#900EA4","#CC4779","#0D0887","#CC4779","#F2834C","#42049D","#CC4779","#B12A90","#900EA4","#B12A90","#CC4779","#E16462","#6A00A8","#6A00A8","#6A00A8","#F0F921","#0D0887","#6A00A8","#900EA4","#B12A90","#900EA4","#6A00A8","#900EA4","#E16462","#6A00A8","#F0F921","#6A00A8","#6A00A8","#0D0887","#6A00A8","#900EA4","#900EA4","#CC4779","#B12A90","#42049D","#0D0887","#900EA4","#900EA4","#900EA4","#900EA4"],"weight":19,"opacity":0.5,"fill":true,"fillColor":["#900EA4","#6A00A8","#900EA4","#900EA4","#CC4779","#0D0887","#CC4779","#F2834C","#42049D","#CC4779","#B12A90","#900EA4","#B12A90","#CC4779","#E16462","#6A00A8","#6A00A8","#6A00A8","#F0F921","#0D0887","#6A00A8","#900EA4","#B12A90","#900EA4","#6A00A8","#900EA4","#E16462","#6A00A8","#F0F921","#6A00A8","#6A00A8","#0D0887","#6A00A8","#900EA4","#900EA4","#CC4779","#B12A90","#42049D","#0D0887","#900EA4","#900EA4","#900EA4","#900EA4"],"fillOpacity":0.9},null,null,["State: Veracruz <br/> Local place: 54 km al SURESTE de SAYULA DE ALEMAN <br/> Date: 2003-03-02 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 58 km al SUR de SAYULA DE ALEMAN <br/> Date: 2003-03-24 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 43 km al SUROESTE de SAYULA DE ALEMAN <br/> Date: 2003-03-25 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 76 km al SUR de MINATITLAN <br/> Date: 2003-03-26 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 41 km al SURESTE de SAYULA DE ALEMAN <br/> Date: 2003-03-26 <br/> Magnitude: 4.1","State: Veracruz <br/> Local place: 19 km al NORESTE de CARLOS A CARRILLO <br/> Date: 2003-03-30 <br/> Magnitude: 3.6","State: Veracruz <br/> Local place: 63 km al SUR de LAS CHOAPAS <br/> Date: 2003-04-14 <br/> Magnitude: 4.1","State: Veracruz <br/> Local place: 37 km al SURESTE de LAS CHOAPAS <br/> Date: 2003-04-14 <br/> Magnitude: 4.3","State: Veracruz <br/> Local place: 65 km al SUROESTE de ISLA <br/> Date: 2003-05-03 <br/> Magnitude: 3.7","State: Veracruz <br/> Local place: 21 km al ESTE de BOCA DEL RIO <br/> Date: 2003-05-24 <br/> Magnitude: 4.1","State: Veracruz <br/> Local place: 63 km al SUR de MINATITLAN <br/> Date: 2003-05-28 <br/> Magnitude: 4","State: Veracruz <br/> Local place: 67 km al SUR de JALTIPAN DE MORELOS <br/> Date: 2003-06-06 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 56 km al SURESTE de LAS CHOAPAS <br/> Date: 2003-06-06 <br/> Magnitude: 4","State: Veracruz <br/> Local place: 60 km al SUR de MINATITLAN <br/> Date: 2003-06-12 <br/> Magnitude: 4.1","State: Veracruz <br/> Local place: 71 km al SUROESTE de LAS CHOAPAS <br/> Date: 2003-06-12 <br/> Magnitude: 4.2","State: Veracruz <br/> Local place: 34 km al SUR de SAYULA DE ALEMAN <br/> Date: 2003-06-16 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 38 km al SUROESTE de LAS CHOAPAS <br/> Date: 2003-06-25 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 18 km al SUR de SAYULA DE ALEMAN <br/> Date: 2003-07-03 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 43 km al SURESTE de SAYULA DE ALEMAN <br/> Date: 2003-07-08 <br/> Magnitude: 4.6","State: Veracruz <br/> Local place: 41 km al SUR de MINATITLAN <br/> Date: 2003-07-13 <br/> Magnitude: 3.6","State: Veracruz <br/> Local place: 58 km al SUROESTE de ISLA <br/> Date: 2003-07-27 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 60 km al SUR de LAS CHOAPAS <br/> Date: 2003-07-31 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 54 km al SUR de SAYULA DE ALEMAN <br/> Date: 2003-08-01 <br/> Magnitude: 4","State: Veracruz <br/> Local place: 12 km al NORTE de MINATITLAN <br/> Date: 2003-08-13 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 20 km al NORTE de OTEAPAN <br/> Date: 2003-08-17 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 29 km al SUROESTE de SAYULA DE ALEMAN <br/> Date: 2003-08-24 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 56 km al SUR de LAS CHOAPAS <br/> Date: 2003-08-26 <br/> Magnitude: 4.2","State: Veracruz <br/> Local place: 65 km al SUROESTE de LAS CHOAPAS <br/> Date: 2003-09-18 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 53 km al SUR de SAYULA DE ALEMAN <br/> Date: 2003-09-25 <br/> Magnitude: 4.6","State: Veracruz <br/> Local place: 16 km al SUR de JALTIPAN DE MORELOS <br/> Date: 2003-09-27 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 1 km al SURESTE de SOLEDAD DE DOBLADO <br/> Date: 2003-10-13 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 8 km al SURESTE de CARLOS A CARRILLO <br/> Date: 2003-10-15 <br/> Magnitude: 3.6","State: Veracruz <br/> Local place: 13 km al SUR de SGO TUXTLA <br/> Date: 2003-10-20 <br/> Magnitude: 3.8","State: Veracruz <br/> Local place: 38 km al SURESTE de MINATITLAN <br/> Date: 2003-11-08 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 56 km al SUR de MINATITLAN <br/> Date: 2003-11-12 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 23 km al SURESTE de SAYULA DE ALEMAN <br/> Date: 2003-11-18 <br/> Magnitude: 4.1","State: Veracruz <br/> Local place: 63 km al SUROESTE de LAS CHOAPAS <br/> Date: 2003-11-19 <br/> Magnitude: 4","State: Veracruz <br/> Local place: 55 km al SUROESTE de ISLA <br/> Date: 2003-11-21 <br/> Magnitude: 3.7","State: Veracruz <br/> Local place: 42 km al SUR de SAYULA DE ALEMAN <br/> Date: 2003-11-24 <br/> Magnitude: 3.6","State: Veracruz <br/> Local place: 46 km al SUROESTE de LAS CHOAPAS <br/> Date: 2003-12-10 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 63 km al SUR de JALTIPAN DE MORELOS <br/> Date: 2003-12-22 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 45 km al NORTE de ALLENDE <br/> Date: 2003-12-25 <br/> Magnitude: 3.9","State: Veracruz <br/> Local place: 77 km al SUR de LAS CHOAPAS <br/> Date: 2003-12-29 <br/> Magnitude: 3.9"],null,null,{"interactive":false,"permanent":false,"direction":"auto","opacity":1,"offset":[0,0],"textsize":"10px","textOnly":false,"className":"","sticky":true},null]}],"limits":{"lat":[17.24,19.09],"lng":[-96.41,-93.84999999999999]}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</section>
+<section id="enpecyt2017" class="level3 sw-card cat-data">
 <h3 class="anchored" data-anchor-id="enpecyt2017"><a href="https://github.com/Erickcufe/enpecyt2017">enpecyt2017</a></h3>
 <p><span class="lang-es">Datos de la Encuesta sobre la Percepción Pública de la Ciencia y la Tecnología en México (ENPECyT), de 2005 a 2017.</span><span class="lang-en">Data from the Survey on Public Perception of Science and Technology in Mexico (ENPECyT), 2005–2017.</span></p>
 </section>
-<section id="pef2021-transparenciapresupuestariaprogramas" class="level3 sw-card">
+<section id="pef2021-transparenciapresupuestariaprogramas" class="level3 sw-card cat-data">
 <h3 class="anchored" data-anchor-id="pef2021-transparenciapresupuestariaprogramas"><a href="https://github.com/Erickcufe/pef2021">pef2021</a> · <a href="https://github.com/Erickcufe/TransparenciaPresupuestariaProgramas">TransparenciaPresupuestariaProgramas</a></h3>
 <p><span class="lang-es">Datos del Presupuesto de Egresos de la Federación (PEF) 2021 y de los programas presupuestarios del gasto programable.</span><span class="lang-en">Data from Mexico’s 2021 Federal Expenditure Budget (PEF, Presupuesto de Egresos de la Federación) and its budget programmes.</span></p>
 </section>
 </section>
 <section id="otras-herramientasother-tools" class="level2">
 <h2 class="anchored" data-anchor-id="otras-herramientasother-tools"><span class="lang-es">Otras herramientas</span><span class="lang-en">Other tools</span></h2>
-<section id="qualitycheck" class="level3 sw-card">
+<section id="qualitycheck" class="level3 sw-card cat-other">
 <h3 class="anchored" data-anchor-id="qualitycheck"><a href="https://github.com/Erickcufe/qualitycheck">qualitycheck</a></h3>
 <p><span class="lang-es">Organiza información de lotes de productos farmacéuticos por fecha, lote y producto.</span><span class="lang-en">Organises pharmaceutical product batch information by date, batch and product.</span></p>
 </section>
-<section id="criptodummy" class="level3 sw-card">
+<section id="criptodummy" class="level3 sw-card cat-other">
 <h3 class="anchored" data-anchor-id="criptodummy"><a href="https://github.com/Erickcufe/CriptoDummy">CriptoDummy</a></h3>
 <p><span class="lang-es">Consulta precios de criptomonedas desde la API de Alpha Vantage.</span><span class="lang-en">Retrieves cryptocurrency prices from the Alpha Vantage API.</span></p>
 </section>
-<section id="starwarssay" class="level3 sw-card">
+<section id="starwarssay" class="level3 sw-card cat-other">
 <h3 class="anchored" data-anchor-id="starwarssay"><a href="https://github.com/Erickcufe/starwarssay">starwarssay</a></h3>
 <p><span class="lang-es">Un paquete lúdico: imprime mensajes con arte ASCII de personajes de Star Wars.</span><span class="lang-en">Just for fun: prints messages with ASCII art of Star Wars characters.</span></p>
 <div class="cell">

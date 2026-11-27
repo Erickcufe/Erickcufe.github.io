@@ -1,53 +1,68 @@
 ---
-title: "Erick Cuevas-Fernández"
-pagetitle: "Erick Cuevas-Fernández · Bioinformática y ciencia de datos biológicos"
-about:
-  id: perfil
-  template: trestles
-  image: images/perfil.jpg
-  image-shape: round
-  image-width: 13em
-  image-alt: "Fotografía de Erick Cuevas-Fernández"
-  links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/erickcuevasf
-    - icon: github
-      text: GitHub
-      href: https://github.com/Erickcufe
-    - icon: envelope
-      text: "e.cuevas@ininbio.com"
-      href: mailto:e.cuevas@ininbio.com
+pagetitle: "Erick Cuevas-Fernández"
+body-classes: hero-page
+description: "Bioinformático y científico de datos biológicos · Bioinformatician and biological data scientist"
 ---
 
-:::: {#perfil}
+```{=html}
+<section class="hero column-screen" aria-labelledby="hero-name">
+  <canvas id="pileup" role="img"
+    aria-label="Ilustración de lecturas de secuenciación simuladas alineadas a una referencia, con una pista de cobertura y la variante rs7412 marcada en rojo"></canvas>
+  <div class="hero-text">
+    <h1 id="hero-name">Erick <span class="surname">Cuevas&#8209;Fernández</span></h1>
+    <p class="hero-role">
+      <span class="lang-es">Bioinformático y científico de datos biológicos. Convierto datos de secuenciación masiva en respuestas sobre genomas, comunidades microbianas y enfermedad.</span>
+      <span class="lang-en">Bioinformatician and biological data scientist. I turn high-throughput sequencing data into answers about genomes, microbial communities and disease.</span>
+    </p>
+    <p class="hero-links">
+      <a class="btn" href="https://www.linkedin.com/in/erickcuevasf"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+      <a class="btn" href="https://github.com/Erickcufe"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a>
+      <a class="btn" href="mailto:e.cuevas@ininbio.com"><i class="bi bi-envelope" aria-hidden="true"></i><span class="lang-es">Escríbeme</span><span class="lang-en">Email me</span></a>
+    </p>
+  </div>
+  <p class="hero-caption">
+    <span class="lang-es">Lecturas simuladas alineadas a una referencia. En rojo, rs7412 (C&gt;T), una variante del gen <i>APOE</i> asociada a la enfermedad de Alzheimer.</span>
+    <span class="lang-en">Simulated reads aligned to a reference. In red, rs7412 (C&gt;T), a variant of the <i>APOE</i> gene associated with Alzheimer's disease.</span>
+  </p>
+</section>
+<script src="styles/hero.js" defer></script>
+```
+
+:::: {.columns .intro}
+
+::: {.column width="30%"}
+![](images/perfil.jpg){.portrait fig-alt="Fotografía de Erick Cuevas-Fernández"}
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="66%"}
 
 ::: {.lang-es}
-**Bioinformático · Científico de datos biológicos**
-
-Soy bioquímico de formación, con Maestría en Ciencias Bioquímicas por la Universidad Nacional Autónoma de México (UNAM), y candidato a doctor en Ciencias Bioquímicas por la misma universidad.
+[Soy bioquímico de formación, con Maestría en Ciencias Bioquímicas por la Universidad Nacional Autónoma de México (UNAM), y candidato a doctor en Ciencias Bioquímicas por la misma universidad.]{.lead-line}
 
 Analizo datos de secuenciación masiva de ADN (NGS, *next-generation sequencing*) con genómica comparativa, metagenómica y aprendizaje automático, y desarrollo flujos de análisis y paquetes en R. Me interesan el big data, la genómica de los trastornos psiquiátricos y neurodegenerativos, y el software científico reproducible.
 
-**Actualmente:** Investigación y Desarrollo en Grupo ININBIO · Bioinformático en OMICs Analysis.
+**Actualmente** trabajo en Investigación y Desarrollo en Grupo ININBIO y como bioinformático en OMICs Analysis.
 
 ### Novedades
 
-- **2026.** Artículo aceptado en la revista *Nova Scientia*: «Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis» (SNP: polimorfismo de un solo nucleótido). [Ver publicaciones →](publications.qmd)
+- **2026.** Artículo aceptado en la revista *Nova Scientia*: «Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis» (SNP: polimorfismo de un solo nucleótido). [Ver publicaciones](publications.qmd)
 :::
 
 ::: {.lang-en}
-**Bioinformatician · Biological data scientist**
-
-I am a biochemist by training, with a Master of Science in Biochemical Sciences from the National Autonomous University of Mexico (UNAM, Universidad Nacional Autónoma de México), and a PhD candidate in Biochemical Sciences at the same university.
+[I am a biochemist by training, with a Master of Science in Biochemical Sciences from the National Autonomous University of Mexico (UNAM, Universidad Nacional Autónoma de México), and a PhD candidate in Biochemical Sciences at the same university.]{.lead-line}
 
 I analyse next-generation DNA sequencing (NGS) data using comparative genomics, metagenomics and machine learning, and I build analysis pipelines and R packages. My interests include big data, the genomics of psychiatric and neurodegenerative disorders, and reproducible scientific software.
 
-**Currently:** Research and Development at Grupo ININBIO · Bioinformatician at OMICs Analysis.
+**Currently** I work in Research and Development at Grupo ININBIO and as a bioinformatician at OMICs Analysis.
 
 ### News
 
-- **2026.** Paper accepted in *Nova Scientia*: "Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis" (polygenic risk assessment of single-nucleotide polymorphisms, SNPs, related to atherosclerosis). [See publications →](publications.qmd)
+- **2026.** Paper accepted in *Nova Scientia*: "Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis" (polygenic risk assessment of single-nucleotide polymorphisms, SNPs, related to atherosclerosis). [See publications](publications.qmd)
+:::
+
 :::
 
 ::::

@@ -10,22 +10,22 @@ Aprendí a programar por mi cuenta durante el posgrado y desde entonces trabajo 
 
 ## Experiencia profesional
 
-- **Investigación y Desarrollo** — Grupo ININBIO · *Actual*
+- **Investigación y Desarrollo**, Grupo ININBIO (actualidad)
   Análisis genómicos y metagenómicos, y desarrollo de flujos de análisis y aplicaciones en R para el Laboratorio de Genómica.
-- **Bioinformático** — OMICs Analysis · *2024–presente*
+- **Bioinformático**, OMICs Analysis (2024–presente)
   Análisis de metagenómica completa y de genes marcadores para los sectores público y privado; flujos de trabajo para el ensamble y la anotación de genomas; modelos de aprendizaje automático en proyectos de genómica comparativa.
-- **Analista de datos** — Instituto Nacional de Salud Pública · *2025*
+- **Analista de datos**, Instituto Nacional de Salud Pública (2025)
   Análisis de datos para iniciativas de salud pública.
-- **Analista de datos** — Facultad de Medicina, UAEM · *2024*
+- **Analista de datos**, Facultad de Medicina, UAEM (2024)
   Aplicación de métodos estadísticos a bases de datos especializadas en salud.
 
 ## Formación académica
 
-- **Doctorado en Ciencias Bioquímicas** (candidato) — UNAM · *2020–2025*
-- **Maestría en Ciencias Bioquímicas** — UNAM · *2018–2020*
+- **Doctorado en Ciencias Bioquímicas** (candidato), UNAM (2020–2025)
+- **Maestría en Ciencias Bioquímicas**, UNAM (2018–2020)
   Mención honorífica; el jurado recomendó su postulación a la Medalla Alfonso Caso.
-- **Licenciatura en Ciencias**, área terminal Bioquímica y Biología Molecular — UAEM · *2013–2017*
-- **Técnico Laboratorista Industrial Farmacéutico** — UAEM · *2009–2012*
+- **Licenciatura en Ciencias**, área terminal Bioquímica y Biología Molecular, UAEM (2013–2017)
+- **Técnico Laboratorista Industrial Farmacéutico**, UAEM (2009–2012)
 
 ## Reconocimientos
 
@@ -44,7 +44,7 @@ Aprendí a programar por mi cuenta durante el posgrado y desde entonces trabajo 
 
 ## Idiomas
 
-Español (nativo) · Inglés (IELTS Académico, B2) · Francés (B1)
+Español (nativo), inglés (IELTS Académico, B2) y francés (B1).
 
 ## Fuera del trabajo
 
@@ -58,22 +58,22 @@ I taught myself to program during graduate school, and since then I have worked 
 
 ## Professional experience
 
-- **Research and Development** — Grupo ININBIO · *Current*
+- **Research and Development**, Grupo ININBIO (current)
   Genomic and metagenomic analyses, and development of analysis pipelines and R applications for the Genomics Laboratory.
-- **Bioinformatician** — OMICs Analysis · *2024–present*
+- **Bioinformatician**, OMICs Analysis (2024–present)
   Shotgun and marker-gene metagenomics for public- and private-sector clients; genome assembly and annotation workflows; machine-learning models for comparative genomics projects.
-- **Data analyst** — National Institute of Public Health (Instituto Nacional de Salud Pública) · *2025*
+- **Data analyst**, National Institute of Public Health (Instituto Nacional de Salud Pública) (2025)
   Data analysis for public-health initiatives.
-- **Data analyst** — School of Medicine, UAEM · *2024*
+- **Data analyst**, School of Medicine, UAEM (2024)
   Statistical methods applied to specialised health databases.
 
 ## Education
 
-- **PhD in Biochemical Sciences** (candidate) — UNAM · *2020–2025*
-- **MSc in Biochemical Sciences** — UNAM · *2018–2020*
+- **PhD in Biochemical Sciences** (candidate), UNAM (2020–2025)
+- **MSc in Biochemical Sciences**, UNAM (2018–2020)
   Honourable mention; the examination committee recommended nomination for the Alfonso Caso Medal.
-- **BSc in Biochemistry and Molecular Biology** (Licenciatura en Ciencias) — UAEM · *2013–2017*
-- **Pharmaceutical Industrial Laboratory Technician** — UAEM · *2009–2012*
+- **BSc in Biochemistry and Molecular Biology** (Licenciatura en Ciencias), UAEM (2013–2017)
+- **Pharmaceutical Industrial Laboratory Technician**, UAEM (2009–2012)
 
 ## Awards
 
@@ -92,7 +92,7 @@ I taught myself to program during graduate school, and since then I have worked 
 
 ## Languages
 
-Spanish (native) · English (IELTS Academic, B2) · French (B1)
+Spanish (native), English (IELTS Academic, B2) and French (B1).
 
 ## Outside work
 

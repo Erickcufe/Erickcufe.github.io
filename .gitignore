@@ -14,3 +14,5 @@ Erick_Cuevas_CV_BioInfo.pdf
 
 # Carpeta que crea la app de Claude en tu computadora
 Claude outputs/
+
+**/*.quarto_ipynb
