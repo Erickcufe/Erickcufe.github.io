@@ -1,6 +1,6 @@
 ---
 title: "[Investigación]{.lang-es}[Research]{.lang-en}"
-pagetitle: "Investigación · Research — Erick Cuevas-Fernández"
+pagetitle: "Investigación · Research"
 ---
 
 ::: {.lang-es}

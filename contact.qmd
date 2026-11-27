@@ -1,6 +1,6 @@
 ---
 title: "[Contacto]{.lang-es}[Contact]{.lang-en}"
-pagetitle: "Contacto · Contact — Erick Cuevas-Fernández"
+pagetitle: "Contacto · Contact"
 ---
 
 ::: {.lang-es}

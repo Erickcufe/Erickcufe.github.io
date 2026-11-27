@@ -1,6 +1,6 @@
 ---
 title: "[Sobre mí]{.lang-es}[About]{.lang-en}"
-pagetitle: "Sobre mí · About — Erick Cuevas-Fernández"
+pagetitle: "Sobre mí · About"
 ---
 
 ::: {.lang-es}

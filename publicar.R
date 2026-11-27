@@ -8,6 +8,21 @@
 #                               "Erickcufe/starwarssay", "ComunidadBioInfo/mxearthquakes"))
 #   - Google Chrome o Chromium (pagedown lo usa para imprimir el CV a PDF)
 
+# 0. Si Quarto no está en el PATH (p. ej. al correr con Rscript desde la terminal),
+#    usar el Quarto que viene incluido con RStudio.
+if (Sys.which("quarto") == "" && Sys.getenv("QUARTO_PATH") == "") {
+  candidatos <- c(
+    "/usr/lib/rstudio/resources/app/bin/quarto/bin/quarto",          # Linux
+    "/usr/lib/rstudio/bin/quarto/bin/quarto",                        # Linux (versiones anteriores)
+    "/Applications/RStudio.app/Contents/Resources/app/quarto/bin/quarto",  # macOS
+    "C:/Program Files/RStudio/resources/app/bin/quarto/bin/quarto.exe"     # Windows
+  )
+  encontrado <- candidatos[file.exists(candidatos)][1]
+  if (is.na(encontrado)) stop("No encontré Quarto. Instálalo desde https://quarto.org o define QUARTO_PATH.")
+  Sys.setenv(QUARTO_PATH = encontrado)
+  message("Usando Quarto de RStudio: ", encontrado)
+}
+
 # 1. CV académico (español e inglés): HTML con Quarto -> PDF con Chrome
 quarto::quarto_render("cv")
 for (idioma in c("es", "en")) {

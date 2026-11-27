@@ -1,6 +1,6 @@
 ---
 title: "[Docencia y divulgación]{.lang-es}[Teaching and outreach]{.lang-en}"
-pagetitle: "Docencia y divulgación · Teaching and outreach — Erick Cuevas-Fernández"
+pagetitle: "Docencia y divulgación · Teaching and outreach"
 aliases:
   - talks.html
 ---

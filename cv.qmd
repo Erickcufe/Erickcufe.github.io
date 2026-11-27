@@ -1,6 +1,6 @@
 ---
 title: "CV"
-pagetitle: "CV — Erick Cuevas-Fernández"
+pagetitle: "CV"
 ---
 
 ::: {.lang-es}

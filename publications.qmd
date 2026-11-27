@@ -1,6 +1,6 @@
 ---
 title: "[Publicaciones]{.lang-es}[Publications]{.lang-en}"
-pagetitle: "Publicaciones · Publications — Erick Cuevas-Fernández"
+pagetitle: "Publicaciones · Publications"
 ---
 
 ## [Artículos]{.lang-es}[Journal articles]{.lang-en}

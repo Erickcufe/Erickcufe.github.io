@@ -130,7 +130,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 
 // ---- Presentación (foto + texto) ---------------------------------------------
 .intro.columns { align-items: flex-start; gap: 0; }
-.intro .portrait img, img.portrait {
+.content .intro img.portrait, .content .intro .portrait img {
   width: 100%; max-width: 230px; aspect-ratio: 1; object-fit: cover; border-radius: 50%;
   box-shadow: 0 0 0 4px var(--paper), 0 0 0 5px var(--rule);
 }
@@ -138,7 +138,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 @media (max-width: 767.98px) {
   .intro.columns { flex-wrap: wrap; }
   .intro .column { width: 100% !important; }
-  .intro .portrait img, .intro img.portrait { max-width: 160px; margin-bottom: 1rem; }
+  .content .intro img.portrait, .content .intro .portrait img { max-width: 160px; margin-bottom: 1rem; }
 }
 
 // ---- Listas de entradas (publicaciones, docencia) ----------------------------

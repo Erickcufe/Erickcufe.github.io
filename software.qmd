@@ -1,9 +1,11 @@
 ---
 title: "[Software y paquetes de R]{.lang-es}[Software and R packages]{.lang-en}"
-pagetitle: "Software — Erick Cuevas-Fernández"
+pagetitle: "Software"
 execute:
   message: false
   warning: false
+code-fold: true
+code-summary: "Código / Code"
 ---
 
 ::: {.lang-es}

@@ -1,4 +1,6 @@
 ---
+title: "Erick Cuevas-Fernández"
+title-block-style: none
 pagetitle: "Erick Cuevas-Fernández"
 body-classes: hero-page
 description: "Bioinformático y científico de datos biológicos · Bioinformatician and biological data scientist"
