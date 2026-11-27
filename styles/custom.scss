@@ -1,0 +1,49 @@
+/*-- scss:defaults --*/
+// Paleta sobria: azul petróleo como acento
+$primary: #1f5f7a !default;
+$font-family-sans-serif: "Source Sans 3", "Source Sans Pro", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !default;
+$headings-font-family: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif !default;
+$font-size-root: 17px !default;
+$line-height-base: 1.65 !default;
+$headings-font-weight: 600 !default;
+$navbar-bg: #ffffff !default;
+$navbar-fg: #2b3a42 !default;
+$link-decoration: none !default;
+
+/*-- scss:rules --*/
+
+.navbar { border-bottom: 1px solid rgba(0,0,0,.08); }
+.navbar-title { font-family: $headings-font-family; font-weight: 600; }
+
+main.content { max-width: 860px; }
+h1.title, .quarto-title h1 { font-size: 2.1rem; }
+h2 { margin-top: 2.2rem; padding-bottom: .3rem; border-bottom: 1px solid rgba(127,127,127,.25); }
+h3 { margin-top: 1.6rem; font-size: 1.2rem; }
+
+// Listas de publicaciones, docencia, etc.
+.entry-list > ul, ul.entry-list { list-style: none; padding-left: 0; }
+.entry-list > ul > li, ul.entry-list > li { margin-bottom: 1rem; padding-left: .9rem; border-left: 3px solid rgba(31,95,122,.35); }
+.meta { color: #6c757d; font-size: .92rem; }
+.badge-status { display: inline-block; font-size: .78rem; padding: .05rem .5rem; border-radius: 1rem;
+  border: 1px solid $primary; color: $primary; margin-left: .35rem; vertical-align: middle; }
+
+// Tarjetas de software
+.sw-card { border: 1px solid rgba(127,127,127,.25); border-radius: .5rem; padding: 1rem 1.2rem; margin-bottom: 1.2rem; }
+.sw-card h3 { margin-top: 0; }
+
+// Botones de enlaces
+.link-buttons a.btn { margin: .25rem .4rem .25rem 0; }
+
+// Botón de idioma en la barra
+#lang-toggle { font-size: .85rem; font-weight: 600; padding: .15rem .55rem; margin-left: .4rem;
+  border: 1px solid currentColor; border-radius: .35rem; background: transparent; color: inherit; line-height: 1.4; }
+#lang-toggle:focus-visible { outline: 2px solid $primary; outline-offset: 2px; }
+
+// Imágenes dentro del contenido
+.content img.figure-img, .content p > img { border-radius: .5rem; max-width: 100%; height: auto; }
+.about-entity img.about-image { object-fit: cover; }
+
+// Impresión
+@media print {
+  #quarto-header, .nav-footer, #lang-toggle, #quarto-back-to-top { display: none !important; }
+}

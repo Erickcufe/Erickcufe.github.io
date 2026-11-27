@@ -1,0 +1,12 @@
+# Proyecto independiente para el CV (no forma parte del sitio web).
+# 1) quarto render cv          -> cv/cv-es.html y cv/cv-en.html
+# 2) pagedown::chrome_print()   -> PDF en files/  (ver ../publicar.R)
+project:
+  type: default
+format:
+  html:
+    theme: none
+    minimal: true
+    embed-resources: true
+    css: cv.css
+    anchor-sections: false

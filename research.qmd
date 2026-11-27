@@ -1,0 +1,70 @@
+---
+title: "[Investigación]{.lang-es}[Research]{.lang-en}"
+pagetitle: "Investigación · Research — Erick Cuevas-Fernández"
+---
+
+::: {.lang-es}
+Mi trabajo combina la genómica con la ciencia de datos: integro datos públicos y propios de secuenciación, construyo modelos de aprendizaje automático y empaqueto los análisis como software reproducible.
+
+## Líneas de investigación
+
+### 1. Variantes genéticas, demencia y aprendizaje automático
+
+Estudio cómo los polimorfismos de un solo nucleótido (SNP) contribuyen a la demencia y la enfermedad de Alzheimer. En la maestría entrené modelos de bosques aleatorios (*Random Forest*) con SNP de estudios de asociación del genoma completo (GWAS), enriquecidos con frecuencias alélicas del Proyecto 1000 Genomas, para predecir su asociación con cinco tipos de demencia. Además, con un modelo XGBoost entrenado sobre resúmenes de PubMed, asocié genes con los tipos celulares de la unidad neurovascular. El resultado fue la aplicación web SNP-Cell CRAD v0.2, un catálogo para generar hipótesis que vincula SNP, genes y tipos celulares. En el doctorado amplío este enfoque al metaanálisis de SNP no codificantes asociados a demencia.
+
+### 2. Transcriptómica de célula única en la progresión del Alzheimer
+
+Analizo datos transcriptómicos de célula única para comparar la desregulación de las neuronas que expresan RORB en la corteza frontal y la corteza entorrinal a lo largo de los estadios de Braak. Este trabajo está en un manuscrito enviado.
+
+### 3. Riesgo poligénico en enfermedades complejas
+
+Evalúo puntajes de riesgo poligénico construidos a partir de SNP asociados a enfermedades complejas, como la aterosclerosis. Este trabajo se publicará en la revista *Nova Scientia*.
+
+### 4. Genómica comparativa y metagenómica microbiana
+
+Analizo genomas y comunidades microbianas a partir de lecturas cortas (Illumina) y largas (Oxford Nanopore): ensamble y anotación de genomas, pangenomas, filogenia, y metagenómica completa y de genes marcadores (16S/ITS), principalmente en proyectos aplicados del sector agroalimentario y de salud.
+
+### 5. Software científico reproducible
+
+Desarrollo paquetes de R, aplicaciones Shiny y reportes automatizados con Quarto para que los análisis se puedan repetir y compartir. Ver [Software](software.qmd).
+
+## Trayectoria en investigación
+
+- **Laboratorio de Biología de Sistemas y Medicina Traslacional**, UAEM · *desde 2018*. Maestría y doctorado.
+- **Laboratorio de Inmunología Celular**, UAEM · *2016–2017*. Residencia de investigación y tesis de licenciatura sobre la asociación de CBP/β-catenina y p300/β-catenina en promotores de genes de respuesta Wnt/β-catenina.
+- **Laboratorio de Dinámica Viral y Carcinogénesis**, UAEM · *2016–2017*. Tipificación molecular del virus del papiloma humano como apoyo al diagnóstico clínico.
+- **Laboratorio de Neurogenética de Invertebrados**, Instituto de Biotecnología (IBt), UNAM · *2014–2015*. Genes implicados en la percepción de señales nociceptivas en *Drosophila melanogaster*.
+:::
+
+::: {.lang-en}
+My work brings genomics and data science together: I integrate public and in-house sequencing data, build machine-learning models and package analyses as reproducible software.
+
+## Research lines
+
+### 1. Genetic variants, dementia and machine learning
+
+I study how single-nucleotide polymorphisms (SNPs) contribute to dementia and Alzheimer's disease. During my MSc I trained Random Forest models on SNPs from genome-wide association studies (GWAS), enriched with allele frequencies from the 1000 Genomes Project, to predict their association with five types of dementia. I also trained an XGBoost model on PubMed abstracts to link genes to the cell types of the neurovascular unit. The result was SNP-Cell CRAD v0.2, a hypothesis-generating web application that connects SNPs, genes and cell types. In my PhD I extend this approach to a meta-analysis of non-coding SNPs associated with dementia.
+
+### 2. Single-cell transcriptomics of Alzheimer's disease progression
+
+I analyse single-cell transcriptomic data to compare the dysregulation of RORB-expressing neurons in the frontal and entorhinal cortex across Braak stages. This work is in a submitted manuscript.
+
+### 3. Polygenic risk in complex diseases
+
+I evaluate polygenic risk scores built from SNPs associated with complex diseases such as atherosclerosis. This work will be published in *Nova Scientia*.
+
+### 4. Microbial comparative genomics and metagenomics
+
+I analyse microbial genomes and communities from short (Illumina) and long (Oxford Nanopore) reads: genome assembly and annotation, pangenomes, phylogenetics, and shotgun and marker-gene (16S/ITS) metagenomics, mainly in applied projects for the agri-food and health sectors.
+
+### 5. Reproducible scientific software
+
+I develop R packages, Shiny applications and automated Quarto reports so that analyses can be repeated and shared. See [Software](software.qmd).
+
+## Research history
+
+- **Laboratory of Systems Biology and Translational Medicine**, UAEM · *since 2018*. MSc and PhD.
+- **Laboratory of Cellular Immunology**, UAEM · *2016–2017*. Research residency and BSc thesis on CBP/β-catenin and p300/β-catenin association at the promoters of Wnt/β-catenin response genes.
+- **Laboratory of Viral Dynamics and Carcinogenesis**, UAEM · *2016–2017*. Molecular typing of human papillomavirus to support clinical diagnosis.
+- **Laboratory of Invertebrate Neurogenetics**, Institute of Biotechnology (IBt), UNAM · *2014–2015*. Genes involved in the perception of nociceptive signals in *Drosophila melanogaster*.
+:::

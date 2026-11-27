@@ -1,0 +1,66 @@
+# Sitio académico de Erick Cuevas-Fernández
+# Renderizar:  quarto render   (o source("publicar.R") en R)
+project:
+  type: website
+  output-dir: docs              # GitHub Pages publica desde master /docs
+  render:
+    - "*.qmd"
+    - "!cv/"                    # el CV es un proyecto aparte (cv/_quarto.yml)
+    - "!papeles_curriculum/"
+  resources:
+    - "files/*.pdf"
+
+execute:
+  freeze: auto                  # el código en vivo se ejecuta una vez y se guarda en _freeze/
+
+lang: es
+
+website:
+  title: "Erick Cuevas-Fernández"
+  site-url: "https://erickcufe.github.io"
+  description: "Bioinformático y científico de datos biológicos · Bioinformatician and biological data scientist"
+  favicon: images/favicon.svg
+  page-navigation: false
+  back-to-top-navigation: true
+  open-graph: true
+  navbar:
+    title: "Erick Cuevas-Fernández"
+    collapse-below: lg
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Sobre mí"
+        href: about.qmd
+      - text: "Investigación"
+        href: research.qmd
+      - text: "Publicaciones"
+        href: publications.qmd
+      - text: "Software"
+        href: software.qmd
+      - text: "Docencia y divulgación"
+        href: teaching.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Contacto"
+        href: contact.qmd
+    right:
+      - icon: github
+        href: https://github.com/Erickcufe
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/erickcuevasf
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Erick Cuevas-Fernández"
+    right: "Hecho con [Quarto](https://quarto.org) · Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles/custom.scss]
+      dark: [darkly, styles/custom.scss, styles/dark.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header: styles/lang-head.html
+    include-after-body: styles/lang-toggle.html

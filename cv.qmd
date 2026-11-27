@@ -1,0 +1,26 @@
+---
+title: "CV"
+pagetitle: "CV — Erick Cuevas-Fernández"
+---
+
+::: {.lang-es}
+Mi currículum académico completo, con formación, experiencia, publicaciones, docencia y reconocimientos.
+
+::: {.link-buttons}
+[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Descargar CV en español (PDF)](files/CV_Erick_Cuevas-Fernandez_ES.pdf){.btn .btn-primary}
+[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> English CV (PDF)](files/CV_Erick_Cuevas-Fernandez_EN.pdf){.btn .btn-outline-primary}
+:::
+
+**En resumen:** bioinformático y científico de datos biológicos; candidato a doctor en Ciencias Bioquímicas por la Universidad Nacional Autónoma de México (UNAM); experiencia en secuenciación masiva de ADN, genómica comparativa, metagenómica, aprendizaje automático y desarrollo de software en R. Los detalles están en [Sobre mí](about.qmd), [Investigación](research.qmd), [Publicaciones](publications.qmd) y [Docencia y divulgación](teaching.qmd).
+:::
+
+::: {.lang-en}
+My full academic CV, including education, experience, publications, teaching and awards.
+
+::: {.link-buttons}
+[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Download CV in English (PDF)](files/CV_Erick_Cuevas-Fernandez_EN.pdf){.btn .btn-primary}
+[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> CV en español (PDF)](files/CV_Erick_Cuevas-Fernandez_ES.pdf){.btn .btn-outline-primary}
+:::
+
+**In short:** bioinformatician and biological data scientist; PhD candidate in Biochemical Sciences at the National Autonomous University of Mexico (UNAM); experience in next-generation DNA sequencing, comparative genomics, metagenomics, machine learning and R software development. Details are under [About](about.qmd), [Research](research.qmd), [Publications](publications.qmd) and [Teaching and outreach](teaching.qmd).
+:::

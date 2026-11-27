@@ -1,0 +1,19 @@
+---
+title: "[Contacto]{.lang-es}[Contact]{.lang-en}"
+pagetitle: "Contacto · Contact — Erick Cuevas-Fernández"
+---
+
+::: {.lang-es}
+Escríbeme para colaborar en proyectos de genómica, metagenómica o ciencia de datos biológicos, o para cursos y talleres de R.
+:::
+
+::: {.lang-en}
+Get in touch about collaborations in genomics, metagenomics or biological data science, or about R courses and workshops.
+:::
+
+::: {.link-buttons}
+[<i class="bi bi-envelope" aria-hidden="true"></i> e.cuevas@ininbio.com](mailto:e.cuevas@ininbio.com){.btn .btn-primary}
+[<i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn](https://www.linkedin.com/in/erickcuevasf){.btn .btn-outline-primary}
+[<i class="bi bi-github" aria-hidden="true"></i> GitHub · Erickcufe](https://github.com/Erickcufe){.btn .btn-outline-primary}
+[<i class="bi bi-github" aria-hidden="true"></i> GitHub · ecuevasomics](https://github.com/ecuevasomics){.btn .btn-outline-primary}
+:::

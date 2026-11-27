@@ -1,0 +1,35 @@
+---
+title: "[Publicaciones]{.lang-es}[Publications]{.lang-en}"
+pagetitle: "Publicaciones · Publications — Erick Cuevas-Fernández"
+---
+
+## [Artículos]{.lang-es}[Journal articles]{.lang-en}
+
+::: {.entry-list}
+- Loredo Guillén M, Cuevas Fernández E, Hermosillo Valadez J, Rivera M. **Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis.** *Nova Scientia* (ISSN 2007-0705). [Aceptado, en prensa]{.badge-status .lang-es}[Accepted, in press]{.badge-status .lang-en}
+  [Aprobado para publicación el 4 de noviembre de 2026.]{.meta .lang-es}[Approved for publication on 4 November 2026.]{.meta .lang-en}
+
+- Hernández-Acevedo GN, López-Portales OH, Gutiérrez-Reyna DY, Cuevas-Fernández E, Kempis-Calanis LA, Labastida-Conde RG, Aguilar-Luviano OB, Ramírez-Pliego O, Spicuglia S, Lino-Alfaro B, Chagolla-López A, González-de la Vara LE, Santana MA. (2019). **Protein complexes associated with β-catenin differentially influence the differentiation profile of neonatal and adult CD8^+^ T cells.** *Journal of Cellular Physiology*. [doi:10.1002/jcp.28502](https://doi.org/10.1002/jcp.28502) · [PMID: 30924167](https://pubmed.ncbi.nlm.nih.gov/30924167/)
+:::
+
+## [Manuscritos enviados]{.lang-es}[Submitted manuscripts]{.lang-en}
+
+::: {.entry-list}
+- Cuevas-Fernández E, Pérez-Martínez L. **RORB Neurons in Braak Progression: A Comparative Analysis of Frontal Cortex and Entorhinal Cortex Dysregulation Patterns.** [Enviado]{.badge-status .lang-es}[Submitted]{.badge-status .lang-en}
+:::
+
+## [Presentaciones en congresos]{.lang-es}[Conference presentations]{.lang-en}
+
+::: {.entry-list}
+- Cuevas Fernández E, Sánchez-Contla LM, Rivera HM. **Putative single nucleotide polymorphisms associated with Alzheimer's disease by artificial intelligence strategy.** [Presentación oral. IV Congreso de Neurobiología de la Sociedad Mexicana de Bioquímica, Oaxaca, México, abril de 2022.]{.lang-es}[Oral presentation. 4th Neurobiology Congress of the Mexican Society of Biochemistry, Oaxaca, Mexico, April 2022.]{.lang-en}
+
+- Brito Bahena OD, Villarreal Reyes FA, Beltrán-Hernández NE, Cuevas-Fernández E, Rivera HM. **Farmacogenética de biomarcadores asociados a demencia.** [Cartel. XXIII Verano de la Investigación Científica en Morelos, México, 2019. Tercer lugar de la categoría B2 del concurso de carteles.]{.lang-es}[Poster. 23rd Summer of Scientific Research in Morelos, Mexico, 2019. Third place, category B2 of the poster contest.]{.lang-en}
+
+- Cuevas Fernández E, Moncada Vázquez C, Sánchez Méndez J, Loredo Guillén M, Rivera HM. **Identification and Classification of Single Nucleotide Polymorphisms as Biomarkers associated with Dementia through Data Mining and Machine Learning.** [Presentación oral. XXXII Congreso Nacional de Bioquímica, Ixtapa-Zihuatanejo, Guerrero, México, noviembre de 2018.]{.lang-es}[Oral presentation. 32nd National Congress of Biochemistry, Ixtapa-Zihuatanejo, Guerrero, Mexico, November 2018.]{.lang-en}
+
+- Villarreal Reyes FA, Cuevas-Fernández E, Rivera HM. **Sistemas celulares *in silico* como modelo para el estudio de la demencia.** [Presentación oral. XXXII Congreso Nacional de Bioquímica, Ixtapa-Zihuatanejo, Guerrero, México, 2018.]{.lang-es}[Oral presentation. 32nd National Congress of Biochemistry, Ixtapa-Zihuatanejo, Guerrero, Mexico, 2018.]{.lang-en}
+
+- Cuevas Fernández E, Gutiérrez Reyna DY, López Portales OH, Gómez Gómez O, Hernández Acevedo GN, Ramírez Pliego O, Santana MA. **Differential recruitment of β-catenin to the promoters of genes associated with proliferation and differentiation in neonate and adult CD8^+^ T cells.** [Cartel. IV Congreso de Transducción de Señales, Puerto Vallarta, Jalisco, México, octubre de 2017.]{.lang-es}[Poster. 4th Signal Transduction Congress, Puerto Vallarta, Jalisco, Mexico, October 2017.]{.lang-en}
+:::
+
+![[Presentación oral en el XXXII Congreso Nacional de Bioquímica (2018).]{.lang-es}[Oral presentation at the 32nd National Congress of Biochemistry (2018).]{.lang-en}](images/confe.jpg){fig-alt="Erick Cuevas-Fernández presenta en un podio frente a una diapositiva sobre polimorfismos de un solo nucleótido y demencia" width="70%"}

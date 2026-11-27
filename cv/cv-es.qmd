@@ -1,0 +1,127 @@
+---
+pagetitle: "CV — Erick Cuevas-Fernández"
+lang: es
+---
+
+::: {.cv-header}
+# Erick Cuevas-Fernández
+
+[Bioinformático · Científico de datos biológicos]{.role}
+
+[[e.cuevas@ininbio.com](mailto:e.cuevas@ininbio.com) · [linkedin.com/in/erickcuevasf](https://www.linkedin.com/in/erickcuevasf) · [github.com/Erickcufe](https://github.com/Erickcufe) · [erickcufe.github.io](https://erickcufe.github.io)]{.contact}
+:::
+
+## Perfil
+
+Bioquímico y candidato a doctor en Ciencias Bioquímicas por la Universidad Nacional Autónoma de México (UNAM). Analizo datos de secuenciación masiva de ADN (NGS, *next-generation sequencing*) de Illumina y Oxford Nanopore con genómica comparativa, metagenómica, estadística y aprendizaje automático, y desarrollo flujos de análisis y paquetes en R. Intereses: big data, genómica de trastornos psiquiátricos y neurodegenerativos, y software científico reproducible.
+
+## Formación académica
+
+- [2020–2025]{.when} **Doctorado en Ciencias Bioquímicas** (candidato). Universidad Nacional Autónoma de México (UNAM).
+- [2018–2020]{.when} **Maestría en Ciencias Bioquímicas.** UNAM. Mención honorífica; el jurado recomendó su postulación a la Medalla Alfonso Caso.
+  [Tesis: «Identificación de biomarcadores asociados a demencia para proponer un sistema biológico neuronal y circulante para su estudio». Tutor: Dr. Heriberto Manuel Rivera.]{.note}
+- [2013–2017]{.when} **Licenciatura en Ciencias**, área terminal Bioquímica y Biología Molecular. Universidad Autónoma del Estado de Morelos (UAEM).
+- [2009–2012]{.when} **Técnico Laboratorista Industrial Farmacéutico.** UAEM.
+
+## Experiencia profesional
+
+- [Actual]{.when} **Investigación y Desarrollo** — Grupo ININBIO.
+  Análisis genómicos y metagenómicos; desarrollo de flujos de análisis y aplicaciones en R para el Laboratorio de Genómica.
+- [2024–presente]{.when} **Bioinformático** — OMICs Analysis.
+  Análisis de metagenómica completa y de genes marcadores para los sectores público y privado; flujos de trabajo para ensamble y anotación de genomas; modelos de aprendizaje automático en genómica comparativa.
+- [2025]{.when} **Analista de datos** — Instituto Nacional de Salud Pública.
+  Análisis de datos para iniciativas de salud pública.
+- [2024]{.when} **Analista de datos** — Facultad de Medicina, UAEM.
+  Aplicación de métodos estadísticos a bases de datos especializadas en salud.
+
+## Experiencia en investigación
+
+- [Desde 2018]{.when} **Laboratorio de Biología de Sistemas y Medicina Traslacional**, UAEM. Proyectos de maestría y doctorado sobre polimorfismos de un solo nucleótido (SNP) asociados a demencia.
+- [2016–2017]{.when} **Residencia de investigación, Laboratorio de Inmunología Celular**, UAEM. Tesis de licenciatura: «Evaluación de la asociación de CBP/β-catenina y p300/β-catenina en las regiones promotoras de una selección de genes de respuesta Wnt/β-catenina». Supervisora: Dra. Ma. Angélica Santana Calderón.
+- [2016–2017]{.when} **Laboratorio de Dinámica Viral y Carcinogénesis**, UAEM. «Tipificación molecular del virus del papiloma humano para ayudar al diagnóstico clínico». Supervisor: Dr. Raúl Peralta Rodríguez.
+- [2014–2015]{.when} **Laboratorio de Neurogenética de Invertebrados**, Instituto de Biotecnología, UNAM. «Identificación y caracterización de genes implicados en la percepción y procesamiento de señales nociceptivas en *Drosophila melanogaster*». Supervisor: Dr. Enrique Reynaud Garza.
+- [2012]{.when} **Estancia de investigación, Centro de Investigaciones Químicas**, UAEM. Síntesis asimétrica de ácidos aminofosfónicos.
+
+## Publicaciones
+
+### Artículos
+
+- Loredo Guillén M, **Cuevas Fernández E**, Hermosillo Valadez J, Rivera M. Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis. *Nova Scientia*. [Aceptado (noviembre de 2026), en prensa.]{.status}
+- Hernández-Acevedo GN, López-Portales OH, Gutiérrez-Reyna DY, **Cuevas-Fernández E**, Kempis-Calanis LA, Labastida-Conde RG, Aguilar-Luviano OB, Ramírez-Pliego O, Spicuglia S, Lino-Alfaro B, Chagolla-López A, González-de la Vara LE, Santana MA. (2019). Protein complexes associated with β-catenin differentially influence the differentiation profile of neonatal and adult CD8^+^ T cells. *Journal of Cellular Physiology*. doi:10.1002/jcp.28502. PMID: 30924167.
+
+### Manuscritos enviados
+
+- **Cuevas-Fernández E**, Pérez-Martínez L. RORB Neurons in Braak Progression: A Comparative Analysis of Frontal Cortex and Entorhinal Cortex Dysregulation Patterns. [Enviado.]{.status}
+
+## Presentaciones en congresos
+
+- [2022]{.when} **Cuevas Fernández E**, Sánchez-Contla LM, Rivera HM. *Putative single nucleotide polymorphisms associated with Alzheimer's disease by artificial intelligence strategy.* Oral. IV Congreso de Neurobiología de la Sociedad Mexicana de Bioquímica, Oaxaca.
+- [2019]{.when} Brito Bahena OD, Villarreal Reyes FA, Beltrán-Hernández NE, **Cuevas-Fernández E**, Rivera HM. *Farmacogenética de biomarcadores asociados a demencia.* Cartel, tercer lugar de la categoría B2. XXIII Verano de la Investigación Científica en Morelos.
+- [2018]{.when} **Cuevas Fernández E**, Moncada Vázquez C, Sánchez Méndez J, Loredo Guillén M, Rivera HM. *Identification and Classification of Single Nucleotide Polymorphisms as Biomarkers associated with Dementia through Data Mining and Machine Learning.* Oral. XXXII Congreso Nacional de Bioquímica, Ixtapa-Zihuatanejo, Guerrero.
+- [2018]{.when} Villarreal Reyes FA, **Cuevas-Fernández E**, Rivera HM. *Sistemas celulares in silico como modelo para el estudio de la demencia.* Oral. XXXII Congreso Nacional de Bioquímica, Ixtapa-Zihuatanejo, Guerrero.
+- [2017]{.when} **Cuevas Fernández E**, Gutiérrez Reyna DY, López Portales OH, Gómez Gómez O, Hernández Acevedo GN, Ramírez Pliego O, Santana MA. *Differential recruitment of β-catenin to the promoters of genes associated with proliferation and differentiation in neonate and adult CD8^+^ T cells.* Cartel. IV Congreso de Transducción de Señales, Puerto Vallarta, Jalisco.
+
+## Docencia
+
+- [2024]{.when} **Docente de Genética.** Facultad de Medicina, UAEM.
+- [2023]{.when} **Instructor.** CDSB 2023: Creando paquetes de R/Bioconductor para análisis transcriptómicos de célula única. Encuentro de Bioinformática en México (EBM) 2023, Nodo Nacional de Bioinformática y Comunidad de Desarrolladores de Software en Bioinformática (CDSB).
+- [2022]{.when} **Instructor.** CDSB 2022: Análisis avanzado de metagenomas. Creando tus flujos de análisis con R/Bioconductor. EBM 2022.
+- [2021]{.when} **Instructor.** Flujos de trabajo con RStudio y creación de Shiny apps. EBM 2021.
+- [2021]{.when} **Instructor certificado de Library Carpentry**, The Carpentries.
+- [2020]{.when} **Instructor.** Minicurso «Introducción a R y RStudio», Red Mexicana de Bioinformática.
+- [2020]{.when} **Instructor.** Cursos en línea «Análisis exploratorio de datos» y «R avanzado».
+- [2019]{.when} **Instructor.** Taller de programación en R, Laboratorio de Biología de Sistemas y Medicina Traslacional, Facultad de Medicina, UAEM.
+- [2019]{.when} **Asesor**, con el Dr. Heriberto Manuel Rivera, del cartel ganador del tercer lugar (categoría B2) del XXIII Verano de la Investigación Científica en Morelos.
+
+## Charlas y divulgación
+
+- [2021]{.when} *Five principles to grow up your R community.* useR! 2021.
+- [2021]{.when} *SNPverso y demencia* y *Presentación de comunidades CDSB.* ConectaR 2021.
+- [2019]{.when} «Inteligencia artificial: ¿realidad o ciencia ficción?». Jornadas de bienvenida, Facultad de Nutrición, UAEM.
+- [2019]{.when} «Inteligencia artificial». Estudiantes de 8.º semestre de Enfermería, Facultad de Enfermería, UAEM.
+
+## Software (paquetes de R)
+
+seekerBio (información de genes y SNP en múltiples bases de datos) · hgdp (Human Genome Diversity Panel) · sgdp (Simons Genome Diversity Project) · ChemLigand (propiedades fisicoquímicas de ligandos y proteínas) · CardiovascularRisk (riesgo cardiovascular) · mxearthquakes (coautor; sismos en México) · enpecyt2017, pef2021 y TransparenciaPresupuestariaProgramas (datos abiertos de México) · qualitycheck · CriptoDummy · starwarssay. Código en [github.com/Erickcufe](https://github.com/Erickcufe).
+
+## Reconocimientos
+
+- [2021–2022]{.when} Tercer lugar, Premio Alzheimer 2021–2022 (2.ª edición), Fundación Moisés Itzkowich – Fundación UNAM.
+- [2020]{.when} Premio Aida Weiss, Programa Universitario de Investigación en Salud (PUIS), UNAM, categoría Tesis de posgrado.
+- [2020]{.when} Mención honorífica en el examen de maestría y recomendación del jurado para la Medalla Alfonso Caso.
+- [2016]{.when} Tercer lugar en aprovechamiento académico, Licenciatura en Ciencias (Bioquímica y Biología Molecular), Instituto de Investigación en Ciencias Básicas y Aplicadas, UAEM.
+
+## Servicio a la comunidad
+
+- [2021–2022]{.when} Miembro de la mesa directiva de la Comunidad de Desarrolladores de Software en Bioinformática (CDSB).
+
+## Formación complementaria
+
+- [2022]{.when} Herramientas para presentaciones profesionales y pronunciación en inglés (12 h). UNAM-Tucson, Centro de Estudios Mexicanos.
+- [2022]{.when} Curso precongreso «Organoids and single-cell sequencing in Neuroscience». IV Congreso de Neurobiología, Sociedad Mexicana de Bioquímica.
+- [2021]{.when} Library Carpentry Instructor Training. The Carpentries.
+- [2020–2021]{.when} Conferencias BioC2020 y BioC2021 (Bioconductor).
+- [2020]{.when} Taller CDSB: Construyendo flujos de trabajo con RStudio y Bioconductor para datos transcriptómicos de célula única (RNA-seq). EBM 2020.
+- [2020]{.when} Curso completo de Machine Learning: Data Science con RStudio (51 h). Udemy.
+- [2019]{.when} CDSB Workshop: How to build and create tidy tools. EBM 2019, Centro de Ciencias Genómicas, UNAM.
+- [2019]{.when} Talleres de la Reunión Internacional de Inteligencia Artificial y sus Aplicaciones (RIIAA 2.0): Deep learning for text mining, Graph networks y Deep generative models (VAE/GAN). Centro de Ciencias de la Complejidad, UNAM.
+- [2019]{.when} Future of Individualized Medicine. La Jolla, California, Estados Unidos.
+- [2018]{.when} Curso-Taller de Deep Learning (60 h). Centro de Investigación en Ciencias, UAEM.
+- [2018]{.when} Taller Internacional de Bioinformática (TIB) 2018, taller T2: Análisis exploratorio y estadístico de datos biológicos usando R. Centro de Ciencias Genómicas, UNAM.
+- [2016]{.when} Primer Simposio en Genómica Funcional y Biología de Sistemas. Centro de Investigación en Dinámica Celular, UAEM.
+- [2014]{.when} XXX Congreso Nacional de Bioquímica. Guadalajara, Jalisco.
+- [2012]{.when} Diplomado «La importancia de las ciencias forenses en el sistema de justicia adversarial» (160 h). UAEM.
+
+## Habilidades técnicas
+
+- **Programación:** R, Python, Bash, Git; Amazon Web Services EC2.
+- **Ensamble y anotación de genomas:** Flye, SPAdes, Canu, Bakta, Prokka, BLAST, DIAMOND.
+- **Control de calidad:** FastQC, NanoPlot, CheckM, identidad promedio de nucleótidos (ANI), QUAST, BUSCO.
+- **Metagenómica:** SqueezeMeta, Kraken, MetaPhlAn, QIIME 2, DADA2.
+- **Genómica comparativa y filogenia:** Roary, RAxML.
+
+## Idiomas
+
+Español (nativo) · Inglés (IELTS Académico, 2019; B2) · Francés (B1)
+
+[Actualizado: noviembre de 2026]{.updated}

@@ -1,0 +1,53 @@
+---
+title: "Erick Cuevas-Fernández"
+pagetitle: "Erick Cuevas-Fernández · Bioinformática y ciencia de datos biológicos"
+about:
+  id: perfil
+  template: trestles
+  image: images/perfil.jpg
+  image-shape: round
+  image-width: 13em
+  image-alt: "Fotografía de Erick Cuevas-Fernández"
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/erickcuevasf
+    - icon: github
+      text: GitHub
+      href: https://github.com/Erickcufe
+    - icon: envelope
+      text: "e.cuevas@ininbio.com"
+      href: mailto:e.cuevas@ininbio.com
+---
+
+:::: {#perfil}
+
+::: {.lang-es}
+**Bioinformático · Científico de datos biológicos**
+
+Soy bioquímico de formación, con Maestría en Ciencias Bioquímicas por la Universidad Nacional Autónoma de México (UNAM), y candidato a doctor en Ciencias Bioquímicas por la misma universidad.
+
+Analizo datos de secuenciación masiva de ADN (NGS, *next-generation sequencing*) con genómica comparativa, metagenómica y aprendizaje automático, y desarrollo flujos de análisis y paquetes en R. Me interesan el big data, la genómica de los trastornos psiquiátricos y neurodegenerativos, y el software científico reproducible.
+
+**Actualmente:** Investigación y Desarrollo en Grupo ININBIO · Bioinformático en OMICs Analysis.
+
+### Novedades
+
+- **2026.** Artículo aceptado en la revista *Nova Scientia*: «Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis» (SNP: polimorfismo de un solo nucleótido). [Ver publicaciones →](publications.qmd)
+:::
+
+::: {.lang-en}
+**Bioinformatician · Biological data scientist**
+
+I am a biochemist by training, with a Master of Science in Biochemical Sciences from the National Autonomous University of Mexico (UNAM, Universidad Nacional Autónoma de México), and a PhD candidate in Biochemical Sciences at the same university.
+
+I analyse next-generation DNA sequencing (NGS) data using comparative genomics, metagenomics and machine learning, and I build analysis pipelines and R packages. My interests include big data, the genomics of psychiatric and neurodegenerative disorders, and reproducible scientific software.
+
+**Currently:** Research and Development at Grupo ININBIO · Bioinformatician at OMICs Analysis.
+
+### News
+
+- **2026.** Paper accepted in *Nova Scientia*: "Evaluación de riesgo poligénico de SNPs relacionados con la aterosclerosis" (polygenic risk assessment of single-nucleotide polymorphisms, SNPs, related to atherosclerosis). [See publications →](publications.qmd)
+:::
+
+::::

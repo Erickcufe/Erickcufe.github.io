@@ -1,0 +1,77 @@
+---
+title: "[Docencia y divulgación]{.lang-es}[Teaching and outreach]{.lang-en}"
+pagetitle: "Docencia y divulgación · Teaching and outreach — Erick Cuevas-Fernández"
+aliases:
+  - talks.html
+---
+
+## [Docencia universitaria]{.lang-es}[University teaching]{.lang-en}
+
+::: {.entry-list}
+- **[Docente de Genética]{.lang-es}[Genetics lecturer]{.lang-en}** — [Facultad de Medicina, Universidad Autónoma del Estado de Morelos (UAEM)]{.lang-es}[School of Medicine, Autonomous University of the State of Morelos (UAEM)]{.lang-en} · *2024*
+:::
+
+## [Talleres como instructor]{.lang-es}[Workshops as instructor]{.lang-en}
+
+[Talleres impartidos con la Comunidad de Desarrolladores de Software en Bioinformática (CDSB) y el Nodo Nacional de Bioinformática (NNB) en el Encuentro de Bioinformática en México (EBM).]{.lang-es}[Workshops taught with the Community of Bioinformatics Software Developers (CDSB) and the National Bioinformatics Node (NNB) at the Mexican Bioinformatics Meeting (EBM, Encuentro de Bioinformática en México).]{.lang-en}
+
+::: {.entry-list}
+- **CDSB 2023: [Creando paquetes de R/Bioconductor para análisis transcriptómicos de célula única]{.lang-es}[Building R/Bioconductor packages for single-cell transcriptomic analysis]{.lang-en}** — EBM 2023, [en línea, 7–11 de agosto de 2023]{.lang-es}[online, 7–11 August 2023]{.lang-en} · [Material](https://github.com/ComunidadBioInfo/cdsb2023)
+- **CDSB 2022: [Análisis avanzado de metagenomas. Creando tus flujos de análisis con R/Bioconductor]{.lang-es}[Advanced metagenome analysis: building your own R/Bioconductor workflows]{.lang-en}** — EBM 2022, [1–5 de agosto de 2022]{.lang-es}[1–5 August 2022]{.lang-en} · [Material](https://github.com/ComunidadBioInfo/cdsb2022)
+- **[Flujos de trabajo con RStudio y creación de Shiny apps]{.lang-es}[Workflows with RStudio and building Shiny apps]{.lang-en}** — EBM 2021, [en línea, 2–13 de agosto de 2021]{.lang-es}[online, 2–13 August 2021]{.lang-en} · [Material](https://github.com/ComunidadBioInfo/cdsb2021_workflows)
+- **[Introducción a R y RStudio]{.lang-es}[Introduction to R and RStudio]{.lang-en}** — [Minicursos de la Red Mexicana de Bioinformática, 2020]{.lang-es}[Mexican Bioinformatics Network mini-courses, 2020]{.lang-en} · [Video](https://www.youtube.com/watch?v=rtyv49poP_k)
+- **[Curso de R: Análisis exploratorio de datos]{.lang-es}[R course: Exploratory data analysis]{.lang-en}** · *2020* · [Material](https://github.com/Erickcufe/Curso2020-Analisis-exploratorio-de-datos) · [Videos]{.lang-es}[Videos]{.lang-en}: [1](https://youtu.be/CJQUEcsz4Zk), [2](https://youtu.be/pSm5yq0LIHw), [3](https://youtu.be/Lwia2RyEBzY), [4](https://youtu.be/NdCTI7EZPpg)
+- **[Curso de R avanzado]{.lang-es}[Advanced R course]{.lang-en}** · *2020* · [Material](https://github.com/Erickcufe/R-avanzado) · [Video](https://youtu.be/RaTLklA12c4)
+- **[Taller de programación en R]{.lang-es}[R programming workshop]{.lang-en}** — [Laboratorio de Biología de Sistemas y Medicina Traslacional, Facultad de Medicina, UAEM]{.lang-es}[Laboratory of Systems Biology and Translational Medicine, School of Medicine, UAEM]{.lang-en} · *2019* · [Material](https://github.com/Erickcufe/Curso-R-2019)
+:::
+
+## [Certificación docente]{.lang-es}[Teaching certification]{.lang-en}
+
+::: {.entry-list}
+- **[Instructor certificado de Library Carpentry (The Carpentries)]{.lang-es}[Certified Library Carpentry Instructor (The Carpentries)]{.lang-en}** · *2021*
+:::
+
+## [Asesoría de estudiantes]{.lang-es}[Student mentoring]{.lang-en}
+
+::: {.entry-list}
+- [Asesoré, junto con el Dr. Heriberto Manuel Rivera, a Fernanda Anaid Villarreal Reyes y Oscar David Brito Bahena en el cartel «Farmacogenética de biomarcadores asociados a demencia», que obtuvo el **tercer lugar de la categoría B2** del XXIII Verano de la Investigación Científica en Morelos (2019).]{.lang-es}[Together with Dr Heriberto Manuel Rivera, I mentored Fernanda Anaid Villarreal Reyes and Oscar David Brito Bahena on the poster "Farmacogenética de biomarcadores asociados a demencia" (pharmacogenetics of dementia-associated biomarkers), which won **third place in category B2** at the 23rd Summer of Scientific Research in Morelos (2019).]{.lang-en}
+:::
+
+## [Charlas y divulgación]{.lang-es}[Talks and outreach]{.lang-en}
+
+::: {.entry-list}
+- **Five principles to grow up your R community** — useR! 2021.
+- **SNPverso y demencia** — ConectaR 2021 · [[Diapositivas]{.lang-es}[Slides]{.lang-en}](https://speakerdeck.com/erickcf/snpverso-y-demencia-conectar-2021)
+- **[Presentación de comunidades CDSB]{.lang-es}[CDSB communities presentation]{.lang-en}** — ConectaR 2021 · [[Diapositivas]{.lang-es}[Slides]{.lang-en}](https://speakerdeck.com/erickcf/cdsb-conectar-2021)
+- **«Inteligencia artificial: ¿realidad o ciencia ficción?»** — [Jornadas de bienvenida al semestre 2019-2, Facultad de Nutrición, UAEM, 22 de agosto de 2019]{.lang-es}[Welcome sessions for the 2019-2 semester, School of Nutrition, UAEM, 22 August 2019]{.lang-en}
+- **«Inteligencia artificial»** — [para estudiantes de 8.º semestre de la Licenciatura en Enfermería, Facultad de Enfermería, UAEM, 10 de junio de 2019]{.lang-es}[for eighth-semester nursing students, School of Nursing, UAEM, 10 June 2019]{.lang-en}
+:::
+
+## [Comunidad]{.lang-es}[Community]{.lang-en}
+
+::: {.entry-list}
+- [Miembro de la mesa directiva de la Comunidad de Desarrolladores de Software en Bioinformática (CDSB)]{.lang-es}[Board member of the Community of Bioinformatics Software Developers (CDSB)]{.lang-en} · *2021–2022*
+:::
+
+::: {layout-ncol="2"}
+![[Minicurso «Introducción a R y RStudio», Red Mexicana de Bioinformática (2020).]{.lang-es}[“Introduction to R and RStudio” mini-course, Mexican Bioinformatics Network (2020).]{.lang-en}](images/Mini_curso_dic.jpg){fig-alt="Mosaico de participantes en videollamada del minicurso Introducción a R y RStudio"}
+
+![[Taller de R en el Laboratorio de Biología de Sistemas y Medicina Traslacional (2019).]{.lang-es}[R workshop at the Laboratory of Systems Biology and Translational Medicine (2019).]{.lang-en}](images/teach.jpg){fig-alt="Estudiantes con computadoras portátiles durante un taller de R en un laboratorio"}
+:::
+
+::: {layout-ncol="2"}
+![[Charla «SNPverso y demencia», ConectaR 2021.]{.lang-es}[“SNPverso y demencia” talk, ConectaR 2021.]{.lang-en}](images/conectar.jpeg){fig-alt="Diapositiva con curvas ROC que comparan modelos Ranger, XGBoost y Random Forest"}
+
+![[Tercer lugar en el XXIII Verano de la Investigación Científica en Morelos (2019).]{.lang-es}[Third place at the 23rd Summer of Scientific Research in Morelos (2019).]{.lang-en}](images/verano.jpg){fig-alt="Cuatro personas posan con un reconocimiento frente a un edificio universitario"}
+:::
+
+## [Material de apoyo para aprender R]{.lang-es}[Resources for learning R]{.lang-en}
+
+- [Advanced R — Hadley Wickham](https://adv-r.hadley.nz)
+- [R Packages — Hadley Wickham y Jennifer Bryan](https://r-pkgs.org)
+- [R para ciencia de datos — Wickham y Grolemund](https://es.r4ds.hadley.nz/)
+- [Mastering Shiny — Hadley Wickham](https://mastering-shiny.org)
+- [R Markdown Cookbook](https://bookdown.org/yihui/rmarkdown-cookbook/)
+- [Efficient R Programming](https://csgillespie.github.io/efficientR/)
+- [The R Inferno](https://www.burns-stat.com/pages/Tutor/R_inferno.pdf)
+- [R Weekly](https://rweekly.org) · [Posit Community](https://forum.posit.co) · [CDSB](https://comunidadbioinfo.github.io/es/)

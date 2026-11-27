@@ -1,0 +1,24 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@600&display=swap">
+<style>
+  /* Bilingüe: se muestra solo el idioma activo (español por defecto) */
+  html:not(.lang-en) .lang-en { display: none !important; }
+  html.lang-en .lang-es { display: none !important; }
+</style>
+<script>
+  // Elige el idioma antes de pintar la página: ?lang=  >  preferencia guardada  >  idioma del navegador
+  (function () {
+    var lang = null;
+    try {
+      var p = new URLSearchParams(window.location.search).get("lang");
+      if (p === "es" || p === "en") { lang = p; localStorage.setItem("site-lang", p); }
+      if (!lang) { lang = localStorage.getItem("site-lang"); }
+    } catch (e) { /* almacenamiento no disponible */ }
+    if (lang !== "es" && lang !== "en") {
+      lang = (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+    }
+    if (lang === "en") { document.documentElement.classList.add("lang-en"); }
+    document.documentElement.setAttribute("lang", lang);
+  })();
+</script>

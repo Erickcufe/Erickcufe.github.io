@@ -1,0 +1,169 @@
+---
+title: "[Software y paquetes de R]{.lang-es}[Software and R packages]{.lang-en}"
+pagetitle: "Software — Erick Cuevas-Fernández"
+execute:
+  message: false
+  warning: false
+---
+
+::: {.lang-es}
+Desarrollo paquetes de R para buscar, depurar y visualizar datos biológicos y datos abiertos. Todos están en GitHub y se instalan con `remotes::install_github()`. Mi cuenta principal es [github.com/Erickcufe](https://github.com/Erickcufe); también publico en [github.com/ecuevasomics](https://github.com/ecuevasomics).
+:::
+
+::: {.lang-en}
+I develop R packages to search, clean and visualise biological and open data. All of them are on GitHub and can be installed with `remotes::install_github()`. My main account is [github.com/Erickcufe](https://github.com/Erickcufe); I also publish at [github.com/ecuevasomics](https://github.com/ecuevasomics).
+:::
+
+```r
+# install.packages("remotes")
+remotes::install_github("Erickcufe/seekerBio")
+```
+
+## [Mis paquetes en el tiempo]{.lang-es}[My packages over time]{.lang-en}
+
+[Año de la última actualización de cada paquete en GitHub.]{.lang-es}[Year of each package's latest update on GitHub.]{.lang-en}
+
+```{r}
+#| fig-height: 4.5
+library(ggplot2)
+paquetes <- data.frame(
+  paquete = c("qualitycheck", "starwarssay", "hgdp", "CardiovascularRisk", "ChemLigand",
+              "CriptoDummy", "enpecyt2017", "pef2021", "TransparenciaPresupuestariaProgramas",
+              "sgdp", "seekerBio"),
+  anio = c(2019, 2020, 2020, 2020, 2020, 2020, 2021, 2021, 2021, 2023, 2024),
+  tema = c("Otras herramientas", "Otras herramientas", "Genómica y salud", "Genómica y salud",
+           "Genómica y salud", "Otras herramientas", "Datos abiertos", "Datos abiertos",
+           "Datos abiertos", "Genómica y salud", "Genómica y salud")
+)
+ggplot(paquetes, aes(x = anio, y = reorder(paquete, -anio), colour = tema)) +
+  geom_point(size = 4) +
+  scale_x_continuous(breaks = 2019:2024) +
+  scale_colour_manual(values = c("Genómica y salud" = "#1f5f7a",
+                                 "Datos abiertos" = "#c0793a",
+                                 "Otras herramientas" = "#7a8a94")) +
+  labs(x = NULL, y = NULL, colour = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "top")
+```
+
+## [Mis paquetes en el tiempo]{.lang-es}[My packages over time]{.lang-en}
+
+[Año de la última actualización de cada paquete en GitHub.]{.lang-es}[Year of each package's latest update on GitHub.]{.lang-en}
+
+```{r}
+#| fig-height: 4.5
+library(ggplot2)
+paquetes <- data.frame(
+  paquete = c("qualitycheck", "starwarssay", "hgdp", "CardiovascularRisk", "ChemLigand",
+              "CriptoDummy", "enpecyt2017", "pef2021", "TransparenciaPresupuestariaProgramas",
+              "sgdp", "seekerBio"),
+  anio = c(2019, 2020, 2020, 2020, 2020, 2020, 2021, 2021, 2021, 2023, 2024),
+  tema = c("Otras herramientas", "Otras herramientas", "Genómica y salud", "Genómica y salud",
+           "Genómica y salud", "Otras herramientas", "Datos abiertos", "Datos abiertos",
+           "Datos abiertos", "Genómica y salud", "Genómica y salud")
+)
+ggplot(paquetes, aes(x = anio, y = reorder(paquete, -anio), colour = tema)) +
+  geom_point(size = 4) +
+  scale_x_continuous(breaks = 2019:2024) +
+  scale_colour_manual(values = c("Genómica y salud" = "#1f5f7a",
+                                 "Datos abiertos" = "#c0793a",
+                                 "Otras herramientas" = "#7a8a94")) +
+  labs(x = NULL, y = NULL, colour = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "top")
+```
+
+## [Genómica y salud]{.lang-es}[Genomics and health]{.lang-en}
+
+::: {.sw-card}
+### [seekerBio](https://github.com/Erickcufe/seekerBio)
+
+[Busca información de genes y de polimorfismos de un solo nucleótido (SNP) en Ensembl y Reactome, y agrupa las vías de Reactome en categorías generales con catálogos que vienen dentro del paquete.]{.lang-es}[Searches gene and single-nucleotide polymorphism (SNP) information in Ensembl and Reactome, and groups Reactome pathways into general categories using catalogues bundled with the package.]{.lang-en}
+
+[Vías de Reactome que incluye cada catálogo de seekerBio (se calcula sin conexión, con los datos del paquete):]{.lang-es}[Reactome pathways in each seekerBio catalogue (computed offline from the package data):]{.lang-en}
+
+```{r}
+#| fig-height: 6
+library(ggplot2)
+catalogos <- grep("_seeker$", data(package = "seekerBio")$results[, "Item"], value = TRUE)
+e <- new.env()
+data(list = catalogos, package = "seekerBio", envir = e)
+conteo <- data.frame(
+  categoria = gsub("_", " ", sub("_seeker$", "", catalogos)),
+  vias = vapply(catalogos, function(x) nrow(e[[x]]), integer(1))
+)
+ggplot(conteo, aes(x = vias, y = reorder(categoria, vias))) +
+  geom_col(fill = "#1f5f7a") +
+  labs(x = "Reactome pathways", y = NULL) +
+  theme_minimal(base_size = 13)
+```
+
+[Clasificar vías de Reactome de un gen (ejemplo de la documentación del paquete, también sin conexión):]{.lang-es}[Classifying a gene's Reactome pathways (example from the package documentation, also offline):]{.lang-en}
+
+```{r}
+vias <- data.frame(
+  Gen = c("MMP12", "MMP12", "MMP12"),
+  ID = c("R-HSA-1442490", "R-HSA-1474228", "R-HSA-1474244"),
+  Path_name = c("Collagen degradation",
+                "Degradation of the extracellular matrix",
+                "Extracellular matrix organization")
+)
+seekerBio::seeker_pathway_order(vias)
+```
+
+[Las funciones que consultan Ensembl en línea, como el gráfico de desequilibrio de ligamiento, se muestran sin ejecutar porque hacen cientos de consultas y pueden tardar horas:]{.lang-es}[Functions that query Ensembl online, such as the linkage-disequilibrium plot, are shown without running because they make hundreds of requests and can take hours:]{.lang-en}
+
+```{r}
+#| eval: false
+seekerBio::seeker_snp_ld_plot("rs7412")   # desequilibrio de ligamiento alrededor de rs7412 (APOE)
+seekerBio::seeker_haploview("rs7412")
+```
+:::
+
+::: {.sw-card}
+### [hgdp](https://github.com/Erickcufe/hgdp)
+
+[Datos depurados del Human Genome Diversity Panel (HGDP), organizados por población.]{.lang-es}[Cleaned data from the Human Genome Diversity Panel (HGDP), organised by population.]{.lang-en}
+:::
+
+::: {.sw-card}
+### [enpecyt2017](https://github.com/Erickcufe/enpecyt2017)
+
+[Datos de la Encuesta sobre la Percepción Pública de la Ciencia y la Tecnología en México (ENPECyT), de 2005 a 2017.]{.lang-es}[Data from the Survey on Public Perception of Science and Technology in Mexico (ENPECyT), 2005–2017.]{.lang-en}
+:::
+
+::: {.sw-card}
+### [pef2021](https://github.com/Erickcufe/pef2021) · [TransparenciaPresupuestariaProgramas](https://github.com/Erickcufe/TransparenciaPresupuestariaProgramas)
+
+[Datos del Presupuesto de Egresos de la Federación (PEF) 2021 y de los programas presupuestarios del gasto programable.]{.lang-es}[Data from Mexico's 2021 Federal Expenditure Budget (PEF, Presupuesto de Egresos de la Federación) and its budget programmes.]{.lang-en}
+:::
+
+## [Otras herramientas]{.lang-es}[Other tools]{.lang-en}
+
+::: {.sw-card}
+### [qualitycheck](https://github.com/Erickcufe/qualitycheck)
+
+[Organiza información de lotes de productos farmacéuticos por fecha, lote y producto.]{.lang-es}[Organises pharmaceutical product batch information by date, batch and product.]{.lang-en}
+:::
+
+::: {.sw-card}
+### [CriptoDummy](https://github.com/Erickcufe/CriptoDummy)
+
+[Consulta precios de criptomonedas desde la API de Alpha Vantage.]{.lang-es}[Retrieves cryptocurrency prices from the Alpha Vantage API.]{.lang-en}
+:::
+
+::: {.sw-card}
+### [starwarssay](https://github.com/Erickcufe/starwarssay)
+
+[Un paquete lúdico: imprime mensajes con arte ASCII de personajes de Star Wars.]{.lang-es}[Just for fun: prints messages with ASCII art of Star Wars characters.]{.lang-en}
+
+```{r}
+#| eval: !expr requireNamespace("starwarssay", quietly = TRUE)
+starwarssay::say("I'm Your Father", by = "darth_vader")
+```
+
+```{r}
+#| eval: !expr requireNamespace("starwarssay", quietly = TRUE)
+starwarssay::say("Prrrr", by = "R2D2")
+```
+:::

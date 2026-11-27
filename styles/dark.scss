@@ -1,0 +1,11 @@
+/*-- scss:defaults --*/
+$primary: #7cc4de !default;
+$navbar-bg: #1f2428 !default;
+$navbar-fg: #e6e6e6 !default;
+$body-bg: #181c1f !default;
+$body-color: #e3e6e8 !default;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid rgba(255,255,255,.08); }
+.meta { color: #a9b3ba; }
+.entry-list > ul > li, ul.entry-list > li { border-left-color: rgba(124,196,222,.45); }

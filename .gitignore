@@ -1,4 +1,16 @@
+# R / RStudio
 .Rproj.user
 .Rhistory
 .RData
 .Ruserdata
+
+# Quarto (archivos temporales)
+/.quarto/
+cv/*.html
+
+# Documentos personales: NUNCA subir al repositorio público
+papeles_curriculum/
+Erick_Cuevas_CV_BioInfo.pdf
+
+# Carpeta que crea la app de Claude en tu computadora
+Claude outputs/

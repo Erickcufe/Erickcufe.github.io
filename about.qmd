@@ -1,0 +1,100 @@
+---
+title: "[Sobre mí]{.lang-es}[About]{.lang-en}"
+pagetitle: "Sobre mí · About — Erick Cuevas-Fernández"
+---
+
+::: {.lang-es}
+Soy bioinformático y científico de datos biológicos. Mi formación empezó en el laboratorio: primero como Técnico Laboratorista Industrial Farmacéutico y después en la Licenciatura en Ciencias, con área terminal en Bioquímica y Biología Molecular, en la Universidad Autónoma del Estado de Morelos (UAEM). En la Maestría en Ciencias Bioquímicas de la Universidad Nacional Autónoma de México (UNAM) di el salto al análisis de datos: usé aprendizaje automático y minería de datos para identificar polimorfismos de un solo nucleótido (SNP) asociados a demencia. Hoy soy candidato a doctor en el mismo programa.
+
+Aprendí a programar por mi cuenta durante el posgrado y desde entonces trabajo con R, Python y Bash en el análisis de datos de secuenciación masiva de ADN (NGS, *next-generation sequencing*), genómica comparativa y metagenómica, tanto en proyectos académicos como en la industria.
+
+## Experiencia profesional
+
+- **Investigación y Desarrollo** — Grupo ININBIO · *Actual*
+  Análisis genómicos y metagenómicos, y desarrollo de flujos de análisis y aplicaciones en R para el Laboratorio de Genómica.
+- **Bioinformático** — OMICs Analysis · *2024–presente*
+  Análisis de metagenómica completa y de genes marcadores para los sectores público y privado; flujos de trabajo para el ensamble y la anotación de genomas; modelos de aprendizaje automático en proyectos de genómica comparativa.
+- **Analista de datos** — Instituto Nacional de Salud Pública · *2025*
+  Análisis de datos para iniciativas de salud pública.
+- **Analista de datos** — Facultad de Medicina, UAEM · *2024*
+  Aplicación de métodos estadísticos a bases de datos especializadas en salud.
+
+## Formación académica
+
+- **Doctorado en Ciencias Bioquímicas** (candidato) — UNAM · *2020–2025*
+- **Maestría en Ciencias Bioquímicas** — UNAM · *2018–2020*
+  Mención honorífica; el jurado recomendó su postulación a la Medalla Alfonso Caso.
+- **Licenciatura en Ciencias**, área terminal Bioquímica y Biología Molecular — UAEM · *2013–2017*
+- **Técnico Laboratorista Industrial Farmacéutico** — UAEM · *2009–2012*
+
+## Reconocimientos
+
+- 3.^er^ lugar, Premio Alzheimer 2021–2022, 2.ª edición, Fundación Moisés Itzkowich – Fundación UNAM.
+- Premio Aida Weiss del Programa Universitario de Investigación en Salud (PUIS) de la UNAM 2020, categoría Tesis de posgrado.
+- 3.^er^ lugar en aprovechamiento académico de la Licenciatura en Ciencias, área terminal Bioquímica y Biología Molecular, Instituto de Investigación en Ciencias Básicas y Aplicadas, UAEM.
+
+## Habilidades
+
+- **Programación:** R, Python, Bash, Git; servidores en la nube (Amazon Web Services EC2).
+- **Ensamble y anotación de genomas:** Flye, SPAdes, Canu, Bakta, Prokka, BLAST, DIAMOND.
+- **Control de calidad:** FastQC, NanoPlot, CheckM, identidad promedio de nucleótidos (ANI), QUAST, BUSCO.
+- **Metagenómica:** SqueezeMeta, Kraken, MetaPhlAn, QIIME 2, DADA2.
+- **Genómica comparativa y filogenia:** Roary, RAxML.
+- **Plataformas de secuenciación:** Illumina y Oxford Nanopore.
+
+## Idiomas
+
+Español (nativo) · Inglés (IELTS Académico, B2) · Francés (B1)
+
+## Fuera del trabajo
+
+Ciclismo, cocina, teatro y bailar salsa.
+:::
+
+::: {.lang-en}
+I am a bioinformatician and biological data scientist. My training began at the bench: first as a Pharmaceutical Industrial Laboratory Technician and then with a Bachelor of Science in Biochemistry and Molecular Biology at the Autonomous University of the State of Morelos (UAEM, Universidad Autónoma del Estado de Morelos). During my Master of Science in Biochemical Sciences at the National Autonomous University of Mexico (UNAM) I moved into data analysis, using machine learning and data mining to identify single-nucleotide polymorphisms (SNPs) associated with dementia. I am now a PhD candidate in the same programme.
+
+I taught myself to program during graduate school, and since then I have worked with R, Python and Bash on next-generation DNA sequencing (NGS) data, comparative genomics and metagenomics, in both academic and industry projects.
+
+## Professional experience
+
+- **Research and Development** — Grupo ININBIO · *Current*
+  Genomic and metagenomic analyses, and development of analysis pipelines and R applications for the Genomics Laboratory.
+- **Bioinformatician** — OMICs Analysis · *2024–present*
+  Shotgun and marker-gene metagenomics for public- and private-sector clients; genome assembly and annotation workflows; machine-learning models for comparative genomics projects.
+- **Data analyst** — National Institute of Public Health (Instituto Nacional de Salud Pública) · *2025*
+  Data analysis for public-health initiatives.
+- **Data analyst** — School of Medicine, UAEM · *2024*
+  Statistical methods applied to specialised health databases.
+
+## Education
+
+- **PhD in Biochemical Sciences** (candidate) — UNAM · *2020–2025*
+- **MSc in Biochemical Sciences** — UNAM · *2018–2020*
+  Honourable mention; the examination committee recommended nomination for the Alfonso Caso Medal.
+- **BSc in Biochemistry and Molecular Biology** (Licenciatura en Ciencias) — UAEM · *2013–2017*
+- **Pharmaceutical Industrial Laboratory Technician** — UAEM · *2009–2012*
+
+## Awards
+
+- 3rd place, Alzheimer Award 2021–2022, 2nd edition, Fundación Moisés Itzkowich – Fundación UNAM.
+- Aida Weiss Award, University Health Research Programme (PUIS, Programa Universitario de Investigación en Salud), UNAM, 2020, graduate thesis category.
+- 3rd place in academic achievement, BSc in Biochemistry and Molecular Biology, Institute for Research in Basic and Applied Sciences, UAEM.
+
+## Skills
+
+- **Programming:** R, Python, Bash, Git; cloud servers (Amazon Web Services EC2).
+- **Genome assembly and annotation:** Flye, SPAdes, Canu, Bakta, Prokka, BLAST, DIAMOND.
+- **Quality control:** FastQC, NanoPlot, CheckM, average nucleotide identity (ANI), QUAST, BUSCO.
+- **Metagenomics:** SqueezeMeta, Kraken, MetaPhlAn, QIIME 2, DADA2.
+- **Comparative genomics and phylogenetics:** Roary, RAxML.
+- **Sequencing platforms:** Illumina and Oxford Nanopore.
+
+## Languages
+
+Spanish (native) · English (IELTS Academic, B2) · French (B1)
+
+## Outside work
+
+Cycling, cooking, theatre and salsa dancing.
+:::

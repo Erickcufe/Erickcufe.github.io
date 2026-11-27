@@ -1,0 +1,54 @@
+<script>
+(function () {
+  // Textos de la barra de navegación (español -> inglés)
+  var NAV = {
+    "Inicio": "Home",
+    "Sobre mí": "About",
+    "Investigación": "Research",
+    "Publicaciones": "Publications",
+    "Software": "Software",
+    "Docencia y divulgación": "Teaching & outreach",
+    "CV": "CV",
+    "Contacto": "Contact"
+  };
+  var root = document.documentElement;
+
+  function current() { return root.classList.contains("lang-en") ? "en" : "es"; }
+
+  function applyNav(lang) {
+    document.querySelectorAll("#quarto-header .menu-text").forEach(function (el) {
+      if (!el.dataset.es) { el.dataset.es = el.textContent.trim(); }
+      var es = el.dataset.es;
+      el.textContent = (lang === "en" && NAV[es]) ? NAV[es] : es;
+    });
+    var meta = document.querySelector('meta[name="pagetitle-en"]');
+    if (!document.body.dataset.titleEs) { document.body.dataset.titleEs = document.title; }
+    document.title = (lang === "en" && meta) ? meta.content : document.body.dataset.titleEs;
+    var btn = document.getElementById("lang-toggle");
+    if (btn) {
+      btn.textContent = lang === "en" ? "ES" : "EN";
+      btn.setAttribute("aria-label", lang === "en" ? "Cambiar a español" : "Switch to English");
+      btn.setAttribute("title", lang === "en" ? "Español" : "English");
+    }
+  }
+
+  function setLang(lang) {
+    root.classList.toggle("lang-en", lang === "en");
+    root.setAttribute("lang", lang);
+    try { localStorage.setItem("site-lang", lang); } catch (e) {}
+    applyNav(lang);
+  }
+
+  // Botón ES/EN junto al selector de modo claro/oscuro
+  var btn = document.createElement("button");
+  btn.id = "lang-toggle";
+  btn.type = "button";
+  btn.addEventListener("click", function () { setLang(current() === "en" ? "es" : "en"); });
+  var tools = document.querySelector("#quarto-header .quarto-navbar-tools") ||
+              document.querySelector("#quarto-header .navbar-collapse") ||
+              document.querySelector("#quarto-header nav");
+  if (tools) { tools.appendChild(btn); }
+
+  applyNav(current());
+})();
+</script>
